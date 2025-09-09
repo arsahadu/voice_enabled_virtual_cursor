@@ -1,0 +1,9 @@
+torch
+torchvision
+torchaudio
+openai-whisper
+soundfile
+sounddevice
+numpy
+pyautogui
+transformers

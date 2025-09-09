@@ -1,0 +1,2501 @@
+command,intent
+சீக்கிரம் மவுஸ் மேலே 5 பிக்சல்கள் நகர்த்து,move
+left click on the link now,click_left
+open budget.xlsx from Documents,open_file
+பாயிண்டர் இடது 150 நகர்த்து,move
+take screenshot,take_screenshot
+"double click at 200,100",double_click
+கர்சர் கீழே 150 பிக்சல் நகர்த்து,move
+மவுஸ் இடது 400 பிக்சல்கள் நகர்த்து,move
+"nudge cursor right by 500, please",move
+scroll 10% of page,scroll_up
+drag button to checkbox,drag_and_drop
+move mouse to the center now,move
+control z ah press pannu,press_key
+drag the button and drop on the radio,drag_and_drop
+tap alt tab,press_key
+க்ரோமில் தமிழ் பாடல்கள் தேடு,search_web
+தாவல் ஐ ரேடியோ மீது இழுத்து விடு,drag_and_drop
+can you type email is test@example.com,type_text
+"click the button, please",click_left
+"move mouse right 5 pixels, please",move
+slide pointer up 250px now,move
+open video.mp4 from Music,open_file
+tap the checkbox quickly,click_left
+button ah drag start pannu,drag_start
+"click at 500,100",click_left
+drag icon to button,drag_and_drop
+open song.mp3 from Projects,open_file
+pointer mela 200 pova please,move
+textbox la drag stop pannu,drag_end
+open by double clicking the checkbox,double_click
+drag the textbox and drop on the file,drag_and_drop
+மெனு ஐ செக்பாக்ஸ் மீது இழுத்து விடு,drag_and_drop
+drag menu to checkbox,drag_and_drop
+scroll right 90 percent,scroll_right
+start dragging the icon,drag_start
+exit cmd,close_app
+open slides.pptx from Pictures,open_file
+can you move mouse up 200 pixels,move
+mouse idathu 25 pixels move pannu ippove,move
+drag file to menu,drag_and_drop
+பாயிண்டர் மேலே 10 நகர்த்து,move
+google la super hit songs search pannu,search_web
+open wikipedia.org,open_url
+button ah checkbox mela drag drop pannu,drag_and_drop
+scroll down 75 percent,scroll_down
+"double click at 400,100",double_click
+drag the checkbox and drop on the icon,drag_and_drop
+please cursor keela 10 px pannu,move
+please slide pointer right 500px,move
+"restore window, please",restore_window
+scroll down 5 lines,scroll_down
+slide pointer right 200px now,move
+drag menu to tab,drag_and_drop
+mouse keela 30 pixels move pannu please,move
+"move mouse to 300,600",move
+icon ah checkbox mela drag drop pannu,drag_and_drop
+press the folder now,click_left
+go to position 300 600,move
+open context menu on the folder,click_right
+nudge cursor right by 200,move
+input meeting at 5 pm quickly,type_text
+drag button to radio,drag_and_drop
+slide pointer down 75px,move
+"double click at 200,300",double_click
+input thank you now,type_text
+"1000,100 la click pannu",click_left
+press escape,press_key
+open by double clicking the image,double_click
+can you press the image,click_left
+drag the menu and drop on the icon,drag_and_drop
+tab mela context menu pannu,click_right
+சீக்கிரம் மவுஸ் இடது 400 பிக்சல்கள் நகர்த்து,move
+can you move mouse down 150 pixels,move
+slide pointer up 30px,move
+write hello world,type_text
+மெனு ஐ இரண்டு முறை கிளிக் செய்,double_click
+folder ah checkbox mela drag drop pannu,drag_and_drop
+teams ah open pannu,open_app
+close teams,close_app
+open by double clicking the tab,double_click
+பவர் பொயிண்ட் திற,open_app
+சீக்கிரம் பாயிண்டர் வலது 40 நகர்த்து,move
+drag the image and drop on the icon,drag_and_drop
+open file report.docx,open_file
+scroll up 66 percent,scroll_up
+explorer ah close pannu,close_app
+மறுபடி செய்,redo
+pointer keela 50 pova,move
+ரேடியோ ஐ கோப்பு மீது இழுத்து விடு,drag_and_drop
+mouse mela 250 pixels move pannu please,move
+can you slide pointer left 15px,move
+nudge cursor left by 150 quickly,move
+slide pointer left 50px quickly,move
+send ctrl w,press_key
+move mouse right 40 pixels,move
+can you left click on the button,click_left
+cursor valathu 500 px pannu ippove,move
+please move mouse up 25 pixels,move
+cursor idathu 500 px pannu,move
+drag the textbox and drop on the tab,drag_and_drop
+mouse mela 300 pixels move pannu,move
+scroll right 33 percent,scroll_right
+textbox mela context menu pannu,click_right
+left click on the textbox now,click_left
+இப்போ கர்சர் இடது 200 பிக்சல் நகர்த்து,move
+படம் மேல் டபுள் கிளிக் பண்ணு,double_click
+drag the link and drop on the folder,drag_and_drop
+பாயிண்டர் மேலே 5 நகர்த்து தயவு செய்து,move
+pointer middle la vai,move
+உரைப்பெட்டி மேல் டபுள் கிளிக் பண்ணு,double_click
+வேர்ட் மூடு,close_app
+சீக்கிரம் பாயிண்டர் மேலே 500 நகர்த்து,move
+pointer keela 100 pova ippove,move
+"enter email is test@example.com, please",type_text
+next track,next_track
+recording start pannu,record_screen
+"right click at 500,200",click_right
+scroll down 100 percent,scroll_down
+press win d now,press_key
+open video.mp4 from Pictures,open_file
+can you slide pointer down 250px,move
+click the textbox,click_left
+begin drag on the file,drag_start
+கர்சர் மேலே 300 பிக்சல் நகர்த்து தயவு செய்து,move
+send win d,press_key
+nudge cursor up by 20 now,move
+icon ah press pannu,click_left
+சீக்கிரம் கர்சர் மேலே 300 பிக்சல் நகர்த்து,move
+icon ah menu mela drag drop pannu,drag_and_drop
+"400,600 இல் கிளிக் பண்ணு",click_left
+can you slide pointer left 400px,move
+stop dragging the folder,drag_end
+open spotify,open_app
+mouse valathu 300 pixels move pannu please,move
+move mouse up 5 pixels now,move
+open new tab and go to stackoverflow.com,open_url
+பாயிண்டர் இடது 75 நகர்த்து தயவு செய்து,move
+பாயிண்டர் வலது 500 நகர்த்து தயவு செய்து,move
+please write email is test@example.com,type_text
+paste here,paste
+open video.mp4 from Downloads,open_file
+radio la double click pannu,double_click
+slide pointer down 250px now,move
+excel ah open pannu,open_app
+ரேடியோ மேல் வலது கிளிக்,click_right
+"double click at 500,800",double_click
+kalai vanakkam type pannu,type_text
+folder la drag stop pannu,drag_end
+பாயிண்டர் கீழே 150 நகர்த்து,move
+copy,copy
+கோப்புறை ஐ உரைப்பெட்டி மீது இழுத்து விடு,drag_and_drop
+slide pointer up 25px quickly,move
+open budget.xlsx from Music,open_file
+save file slides.pptx,save_file
+"800,800 la click pannu",click_left
+hit end,press_key
+can you nudge cursor down by 150,move
+படம் ஐ உரைப்பெட்டி மீது இழுத்து விடு,drag_and_drop
+can you nudge cursor down by 100,move
+mouse keela 250 pixels move pannu ippove,move
+pointer keela 500 pova ippove,move
+please cursor keela 300 px pannu,move
+tab la drag stop pannu,drag_end
+quit powerpoint,close_app
+enter meeting at 5 pm quickly,type_text
+open slides.pptx from Downloads,open_file
+icon ah textbox mela drag drop pannu,drag_and_drop
+send ctrl f,press_key
+உரைப்பெட்டி ஐ இணைப்பு மீது இழுத்து விடு,drag_and_drop
+pointer valathu 75 pova ippove,move
+mouse idathu 150 pixels move pannu,move
+அமைப்புகள் மூடு,close_app
+pointer idathu 400 pova,move
+சீக்கிரம் பாயிண்டர் இடது 25 நகர்த்து,move
+சீக்கிரம் கர்சர் வலது 100 பிக்சல் நகர்த்து,move
+சீக்கிரம் மவுஸ் மேலே 300 பிக்சல்கள் நகர்த்து,move
+checkbox la right click pannu,click_right
+செக்பாக்ஸ் மேல் டபுள் கிளிக் பண்ணு,double_click
+create new folder in Projects,new_file
+கோப்புறை மேல் கிளிக் பண்ணு,click_left
+nudge cursor up by 5 now,move
+start paint,open_app
+mouse mela 25 pixels move pannu seekiram,move
+please mouse mela 30 pixels move pannu,move
+please write my name is John,type_text
+கமாண்ட் ப்ராம்ப்ட் மூடு,close_app
+can you move cursor to bottom right corner,move
+drag the button and drop on the icon,drag_and_drop
+பாயிண்டர் வலது 300 நகர்த்து,move
+scroll up 33 percent,scroll_up
+can you switch window,switch_window
+please mouse keela 30 pixels move pannu,move
+புதுப்பி,refresh
+launch vscode,open_app
+open news.ycombinator.com,open_url
+"right click at 300,200",click_right
+exit chrome,close_app
+cursor idathu 30 px pannu ippove,move
+radio la drag stop pannu,drag_end
+cursor idathu 75 px pannu seekiram,move
+"move mouse right 40 pixels, please",move
+drag button to folder,drag_and_drop
+cursor valathu 500 px pannu seekiram,move
+க்ரோம் திற,open_app
+"nudge cursor up by 75, please",move
+pointer valathu 250 pova ippove,move
+சீக்கிரம் கர்சர் கீழே 75 பிக்சல் நகர்த்து,move
+செக்பாக்ஸ் ஐ படம் மீது இழுத்து விடு,drag_and_drop
+can you slide pointer up 5px,move
+"double click at 200,800",double_click
+"200,600 இல் கிளிக் பண்ணு",click_left
+cursor keela 25 px pannu,move
+பாயிண்டர் வலது 150 நகர்த்து தயவு செய்து,move
+close word,close_app
+close edge,close_app
+இப்போ மவுஸ் கீழே 40 பிக்சல்கள் நகர்த்து,move
+delete key ah press pannu,press_key
+exit settings,close_app
+input hello world,type_text
+பாடல் இயக்கு,play_media
+open stackoverflow.com,open_url
+start firefox,open_app
+drag the image and drop on the file,drag_and_drop
+மவுஸ் மேலே 250 பிக்சல்கள் நகர்த்து,move
+சீக்கிரம் மவுஸ் கீழே 30 பிக்சல்கள் நகர்த்து,move
+next tab,next_tab
+ரேடியோ ஐ படம் மீது இழுத்து விடு,drag_and_drop
+can you nudge cursor down by 300,move
+previous song podu,previous_track
+slide pointer right 150px now,move
+சீக்கிரம் கர்சர் இடது 150 பிக்சல் நகர்த்து,move
+can you click the folder,click_left
+can you minimize window,minimize_window
+start dragging the radio,drag_start
+can you enter meeting at 5 pm,type_text
+slide pointer right 250px quickly,move
+கர்சர் கீழே 250 பிக்சல் நகர்த்து,move
+pointer valathu 100 pova,move
+open context menu on the link,click_right
+கீழ் வலது பக்கம் நகர்த்து,move
+move file report.docx to Projects,drag_and_drop
+nudge cursor down by 25 quickly,move
+பாயிண்டர் மேலே 150 நகர்த்து தயவு செய்து,move
+move mouse down 15 pixels,move
+google python tutorials,search_web
+தாவல் ஐ இழுத்து தொடங்கு,drag_start
+move mouse to the top left,move
+open notes.txt from Music,open_file
+cursor mela 300 px pannu please,move
+open song.mp3 from Videos,open_file
+tap ctrl x,press_key
+please pointer valathu 25 pova,move
+tap the folder,click_left
+double click the folder,double_click
+செக்பாக்ஸ் மீது இடது கிளிக்,click_left
+please move mouse to the top left,move
+write meeting at 5 pm quickly,type_text
+open song.mp3 from Music,open_file
+mouse keela 50 pixels move pannu ippove,move
+move mouse right 15 pixels,move
+can you move mouse right 75 pixels,move
+google la cricket score search pannu,search_web
+visual studio ah open pannu,open_app
+cursor valathu 25 px pannu ippove,move
+hit ctrl y,press_key
+pointer valathu 30 pova,move
+sleep,sleep
+move mouse down 15 pixels now,move
+கோப்புறை மேல் டபுள் கிளிக் பண்ணு,double_click
+exit outlook,close_app
+tab key ah hit pannu,press_key
+send space,press_key
+please press the icon,click_left
+nudge cursor left by 10 quickly,move
+"200,100 இல் கிளிக் பண்ணு",click_left
+open by double clicking the button,double_click
+mouse mela fast ah move pannu,move
+chrome la nalla restaurants thedu,search_web
+move mouse right 75 pixels now,move
+move mouse left 50 pixels,move
+nudge cursor left by 500 quickly,move
+உரைப்பெட்டி ஐ இரண்டு முறை கிளிக் செய்,double_click
+write email is test@example.com quickly,type_text
+"double click at 100,100",double_click
+openai.com open pannu,open_url
+move mouse left 20 pixels now,move
+pointer valathu 40 pova seekiram,move
+nudge cursor left by 500 now,move
+radio ah drag start pannu,drag_start
+google best laptops 2025,search_web
+pointer mela 5 pova ippove,move
+move cursor to bottom left corner,move
+please click the link,click_left
+முந்தைய தாவல்,previous_tab
+pointer mela 200 pova ippove,move
+close calculator,close_app
+scroll up 2 lines,scroll_up
+visual studio ah close pannu,close_app
+slide pointer down 300px,move
+can you tap the radio,click_left
+open by double clicking the menu,double_click
+nudge cursor left by 50 now,move
+please slide pointer right 200px,move
+slide pointer up 10px,move
+"slide pointer down 75px, please",move
+move mouse to the center quickly,move
+restart,restart
+place pointer at middle,move
+start powershell,open_app
+hit page up,press_key
+பாயிண்டர் கீழே 300 நகர்த்து,move
+slide pointer up 25px,move
+விண்டோவை மாற்று,switch_window
+ஒலி அளவு குறை,volume_down
+"double click at 800,200",double_click
+enter my name is John quickly,type_text
+"double click at 1200,300",double_click
+hit ctrl o,press_key
+slide pointer right 30px,move
+drag the image and drop on the checkbox,drag_and_drop
+drag the tab and drop on the menu,drag_and_drop
+mouse mela 250 pixels move pannu ippove,move
+file la right click pannu,click_right
+press the radio now,click_left
+can you input address line one,type_text
+"tap the link, please",click_left
+checkbox ah tab mela drag drop pannu,drag_and_drop
+quit notepad,close_app
+கர்சரை கீழ் வலது மூலையில் போட்டிடு,move
+double click the textbox,double_click
+please pointer idathu 100 pova,move
+exit paint,close_app
+press the icon,click_left
+"800,300 இல் கிளிக் பண்ணு",click_left
+open slides.pptx from Documents,open_file
+cursor mela 30 px pannu please,move
+"move mouse right 200 pixels, please",move
+pointer mela 40 pova,move
+"left click on the image, please",click_left
+slide pointer left 150px,move
+can you enter good morning,type_text
+இப்போ கர்சர் வலது 20 பிக்சல் நகர்த்து,move
+மவுஸ் மேலே 250 பிக்சல்கள் நகர்த்து தயவு செய்து,move
+release drag on the menu,drag_end
+பாயிண்டர் மேலே 5 நகர்த்து,move
+ஜூம் மூடு,close_app
+nudge cursor down by 200 quickly,move
+en peru John type pannu,type_text
+full screen screenshot,take_screenshot
+drag checkbox to file,drag_and_drop
+go to position 400 100,move
+image la right click pannu,click_right
+reload,refresh
+type good morning quickly,type_text
+scroll up 20 percent,scroll_up
+explorer ah open pannu,open_app
+"move cursor to top left corner, please",move
+scroll down 2 pages,scroll_down
+please cursor idathu 500 px pannu,move
+click the folder quickly,click_left
+click the radio now,click_left
+பாயிண்டர் மேலே 30 நகர்த்து,move
+can you input thank you,type_text
+move mouse left 75 pixels quickly,move
+மவுஸ் வலது 40 பிக்சல்கள் நகர்த்து தயவு செய்து,move
+win d ah press pannu,press_key
+open context menu on the file,click_right
+ஆல்ட் டாப் ஐ அழுத்து,press_key
+move cursor to top left corner,move
+"click at 100,800",click_left
+please slide pointer up 10px,move
+press ctrl s now,press_key
+file la double click pannu,double_click
+please pointer mela 50 pova,move
+pointer mela 10 pova seekiram,move
+"move mouse down 50 pixels, please",move
+press ctrl v,press_key
+can you write address line one,type_text
+slack ah open pannu,open_app
+paattu play pannu,play_media
+can you nudge cursor right by 5,move
+"right click at 400,100",click_right
+find notes.txt,find
+எட்ஜ் திற,open_app
+drag tab to file,drag_and_drop
+scroll to 90 percent,scroll_down
+"right click at 400,300",click_right
+tab mela left click pannu,click_left
+சீக்கிரம் மவுஸ் வலது 100 பிக்சல்கள் நகர்த்து,move
+கோப்புறை ஐ இழுத்து தொடங்கு,drag_start
+"slide pointer left 15px, please",move
+"right click at 1000,800",click_right
+மவுஸ் கீழே 250 பிக்சல்கள் நகர்த்து,move
+send ctrl c,press_key
+can you enter my name is John,type_text
+close vlc,close_app
+icon la double click pannu,double_click
+please write thank you,type_text
+mouse valathu 40 pixels move pannu,move
+image ah drag start pannu,drag_start
+please move mouse to the bottom right,move
+pointer idathu 150 pova seekiram,move
+launch edge,open_app
+hit ctrl s,press_key
+start chrome,open_app
+"press the textbox, please",click_left
+க்ரோமில் சிறந்த லேப்டாப்கள் தேடு,search_web
+please enter meeting at 5 pm,type_text
+"right click at 400,200",click_right
+cursor valathu 40 px pannu please,move
+மவுஸ் கீழே 150 பிக்சல்கள் நகர்த்து,move
+please move mouse up 300 pixels,move
+slide pointer left 20px quickly,move
+move file notes.txt to Projects,drag_and_drop
+mouse idathu 30 pixels move pannu please,move
+tab ah link mela drag drop pannu,drag_and_drop
+place pointer at bottom right now,move
+stop dragging the radio,drag_end
+move file image.png to Documents,drag_and_drop
+open slides.pptx from Desktop,open_file
+"right click at 100,600",click_right
+launch settings,open_app
+file open pannu,open_file
+"double click at 1000,200",double_click
+settings ah close pannu,close_app
+press ctrl o now,press_key
+search cats in chrome,search_web
+பாயிண்டர் கீழே 150 நகர்த்து தயவு செய்து,move
+textbox ah press pannu,click_left
+உரைப்பெட்டி ஐ பட்டன் மீது இழுத்து விடு,drag_and_drop
+பக்கத்தின் கீழே செல்,scroll_to_bottom
+stop dragging the image,drag_end
+cursor mela 15 px pannu,move
+mouse idathu 40 pixels move pannu ippove,move
+search for health tips,search_web
+scroll to 66 percent,scroll_down
+file ah tab mela drag drop pannu,drag_and_drop
+please write meeting at 5 pm,type_text
+can you press the tab,click_left
+கர்சர் கீழே 150 பிக்சல் நகர்த்து தயவு செய்து,move
+press tab,press_key
+slide pointer down 500px,move
+send ctrl x,press_key
+"double click at 300,800",double_click
+search stackoverflow.com for docs,search_web
+இப்போ கர்சர் மேலே 150 பிக்சல் நகர்த்து,move
+can you write email is test@example.com,type_text
+"write my name is John, please",type_text
+can you nudge cursor right by 400,move
+கர்சர் இடது 100 பிக்சல் நகர்த்து,move
+find ah replace pannu,replace
+open image.png from Pictures,open_file
+"100,100 la click pannu",click_left
+ஐகான் க்கான கான்டெக்ஸ்ட் மெனு திற,click_right
+"nudge cursor left by 5, please",move
+please cursor keela 250 px pannu,move
+checkbox ah folder mela drag drop pannu,drag_and_drop
+menu la drag stop pannu,drag_end
+mouse idathu 50 pixels move pannu,move
+please type hello world,type_text
+open by double clicking the link,double_click
+please left click on the file,click_left
+ஆப் பண்ணு,shutdown
+open image.png from Desktop,open_file
+பயர்பாக்ஸ் திற,open_app
+slide pointer down 5px now,move
+go forward,go_forward
+log out,logout
+மவுஸ் மேலே 500 பிக்சல்கள் நகர்த்து தயவு செய்து,move
+find slides.pptx,find
+place cursor at 800 800,move
+"1000,200 இல் கிளிக் பண்ணு",click_left
+mouse mela 10 pixels move pannu ippove,move
+cursor idathu 200 px pannu,move
+mouse mela 100 pixels move pannu please,move
+please mouse valathu 10 pixels move pannu,move
+release drag on the tab,drag_end
+input good morning now,type_text
+visit openai.com,open_url
+hit win d,press_key
+can you move mouse right 10 pixels,move
+drag the checkbox and drop on the file,drag_and_drop
+"enter good morning, please",type_text
+can you move mouse right 15 pixels,move
+open openai.com,open_url
+en email test@example.com type pannu,type_text
+"move mouse up 15 pixels, please",move
+write good morning quickly,type_text
+கோப்பு ஐ இழுத்து தொடங்கு,drag_start
+press ctrl v now,press_key
+கூகிளில் சுகாதார குறிப்புகள் தேடு,search_web
+drag the button and drop on the menu,drag_and_drop
+ctrl o press pannu,press_key
+please close window,close_app
+scroll keela,scroll_down
+please mouse mela 500 pixels move pannu,move
+start calculator,open_app
+enter hello world quickly,type_text
+scroll 66% of page,scroll_down
+scroll to 50 percent,scroll_up
+move mouse to the top left now,move
+சீக்கிரம் மவுஸ் கீழே 100 பிக்சல்கள் நகர்த்து,move
+move mouse right 400 pixels,move
+please mouse idathu 15 pixels move pannu,move
+hit ctrl w,press_key
+பாயிண்டர் மேலே 100 நகர்த்து தயவு செய்து,move
+"move mouse to 1200,300",move
+radio ah image mela drag drop pannu,drag_and_drop
+begin drag on the link,drag_start
+can you left click on the image,click_left
+exit teams,close_app
+find song.mp3,find
+mouse valathu 30 pixels move pannu please,move
+scroll 25% of page,scroll_up
+"double click at 1000,100",double_click
+open teams,open_app
+drag image to button,drag_and_drop
+பாயிண்டர் கீழே 25 நகர்த்து தயவு செய்து,move
+start slack,open_app
+"input meeting at 5 pm, please",type_text
+ctrl z ஐ அழுத்து,press_key
+nudge cursor left by 400,move
+move mouse left 40 pixels,move
+"place pointer at top right, please",move
+open report.docx from Projects,open_file
+க்ரோமில் சென்னை வானிலை தேடு,search_web
+launch firefox,open_app
+paste,paste
+close powershell,close_app
+இப்போ பாயிண்டர் மேலே 100 நகர்த்து,move
+please tap the radio,click_left
+கோப்பு ஐ இரண்டு முறை கிளிக் செய்,double_click
+close zoom,close_app
+tap ctrl y,press_key
+"double click at 1000,800",double_click
+write thank you,type_text
+"write hello world, please",type_text
+place cursor at 500 200,move
+menu ah textbox mela drag drop pannu,drag_and_drop
+can you move mouse left 100 pixels,move
+link ah file mela drag drop pannu,drag_and_drop
+பாயிண்டர் கீழே 10 நகர்த்து,move
+பாயிண்டர் இடது 15 நகர்த்து தயவு செய்து,move
+github.com திற,open_url
+drag the menu and drop on the radio,drag_and_drop
+வி.எல்.சி திற,open_app
+pointer idathu 200 pova seekiram,move
+please move mouse left 10 pixels,move
+ctrl v ஐ அழுத்து,press_key
+"400,200 இல் கிளிக் பண்ணு",click_left
+கோப்புறை ஐ இழுத்ததை நிறுத்து,drag_end
+scroll left 20 percent,scroll_left
+நோட்பேட் மூடு,close_app
+நகலெடு,copy
+move file song.mp3 to Projects,drag_and_drop
+right click the image,click_right
+பேக்ஸ்பேஸ் ஐ அழுத்து,press_key
+"minimize window, please",minimize_window
+cursor keela 30 px pannu seekiram,move
+wikipedia.org open pannu,open_url
+"click the link, please",click_left
+"right click at 200,300",click_right
+இப்போ பாயிண்டர் கீழே 150 நகர்த்து,move
+"click the radio, please",click_left
+send enter,press_key
+drag button to link,drag_and_drop
+window maximize pannu,maximize_window
+image la double click pannu,double_click
+விண்டோவை பெரிதாக்கு,maximize_window
+"slide pointer down 20px, please",move
+ctrl o ஐ அழுத்து,press_key
+please cursor idathu 25 px pannu,move
+please slide pointer right 400px,move
+button ah rendu thadavai click pannu,double_click
+mouse idathu 200 pixels move pannu seekiram,move
+கோப்பை திற,open_file
+cursor keela 15 px pannu seekiram,move
+nudge cursor down by 500 quickly,move
+right click the textbox,click_right
+"nudge cursor left by 50, please",move
+can you move mouse up 25 pixels,move
+move file budget.xlsx to Projects,drag_and_drop
+"double click at 100,200",double_click
+press the checkbox,click_left
+link mela left click pannu,click_left
+"press the link, please",click_left
+close terminal,close_app
+tap ctrl z,press_key
+can you slide pointer left 75px,move
+please write hello world,type_text
+please move mouse down 20 pixels,move
+mouse mela konjam move pannu,move
+please enter address line one,type_text
+can you slide pointer up 30px,move
+move mouse right fast,move
+cursor idathu 250 px pannu,move
+இப்போ பாயிண்டர் வலது 100 நகர்த்து,move
+mouse valathu 400 pixels move pannu ippove,move
+en peru John ezhuthu,type_text
+recording stop pannu,stop_recording
+open edge,open_app
+"right click at 1000,600",click_right
+"100,800 இல் கிளிக் பண்ணு",click_left
+press win d,press_key
+"slide pointer up 200px, please",move
+save file image.png,save_file
+pointer keela 500 pova seekiram,move
+please press the textbox,click_left
+cursor mela 100 px pannu please,move
+button ah icon mela drag drop pannu,drag_and_drop
+type my name is John quickly,type_text
+ctrl x ஐ அழுத்து,press_key
+tab key ah press pannu,press_key
+சீக்கிரம் கர்சர் வலது 200 பிக்சல் நகர்த்து,move
+radio ah icon mela drag drop pannu,drag_and_drop
+"slide pointer right 15px, please",move
+vscode ah close pannu,close_app
+"click at 500,800",click_left
+search openai.com for docs,search_web
+change window,switch_window
+write meeting at 5 pm now,type_text
+move mouse right 10 pixels now,move
+கர்சர் மேலே 100 பிக்சல் நகர்த்து தயவு செய்து,move
+பாயிண்டர் கீழே 20 நகர்த்து,move
+can you write my name is John,type_text
+ஸ்பாட்டிஃபை மூடு,close_app
+button mela left click pannu,click_left
+tap win d,press_key
+"slide pointer right 150px, please",move
+ரேடியோ ஐ இரண்டு முறை கிளிக் செய்,double_click
+drag the radio and drop on the link,drag_and_drop
+open context menu on the menu,click_right
+சீக்கிரம் பாயிண்டர் மேலே 30 நகர்த்து,move
+open video.mp4 from Documents,open_file
+release drag on the link,drag_end
+file ah link mela drag drop pannu,drag_and_drop
+pointer idathu 250 pova ippove,move
+can you slide pointer up 400px,move
+create new file notes.txt,new_file
+create new file report.docx,new_file
+can you slide pointer down 400px,move
+cursor idathu 10 px pannu please,move
+பாயிண்டர் வலது 150 நகர்த்து,move
+சீக்கிரம் கர்சர் கீழே 250 பிக்சல் நகர்த்து,move
+system lock pannu,lock
+mouse idathu 300 pixels move pannu seekiram,move
+please nudge cursor right by 100,move
+drag icon to link,drag_and_drop
+control c ah press pannu,press_key
+can you input my name is John,type_text
+please pointer keela 250 pova,move
+தாவலை மூடு,close_tab
+"nudge cursor up by 5, please",move
+chrome ah open pannu,open_app
+சீக்கிரம் பாயிண்டர் வலது 10 நகர்த்து,move
+can you nudge cursor up by 500,move
+scroll down 90 percent,scroll_down
+can you tap the folder,click_left
+please move mouse down 150 pixels,move
+reopen closed tab,reopen_tab
+"click at 800,200",click_left
+கர்சர் வலது 150 பிக்சல் நகர்த்து தயவு செய்து,move
+nudge cursor left by 250 now,move
+படம் க்கான கான்டெக்ஸ்ட் மெனு திற,click_right
+"right click at 1200,600",click_right
+nudge cursor left by 10,move
+cursor keela 250 px pannu ippove,move
+சீக்கிரம் பாயிண்டர் மேலே 250 நகர்த்து,move
+create new folder in Desktop,new_file
+radio ah file mela drag drop pannu,drag_and_drop
+open github.com,open_url
+find image.png,find
+"right click at 800,100",click_right
+radio mela context menu pannu,click_right
+can you write hello world,type_text
+சீக்கிரம் மவுஸ் இடது 10 பிக்சல்கள் நகர்த்து,move
+pointer mela 20 pova ippove,move
+"right click at 100,300",click_right
+mouse keela 5 pixels move pannu seekiram,move
+cursor keela 500 px pannu please,move
+can you click the image,click_left
+mouse valathu 50 pixels move pannu seekiram,move
+page oda top ku pova,scroll_to_top
+close tab,close_tab
+scroll up 25 percent,scroll_up
+exit explorer,close_app
+தாவல் ஐ இணைப்பு மீது இழுத்து விடு,drag_and_drop
+open chrome,open_app
+nudge cursor right by 25 quickly,move
+cursor valathu 100 px pannu ippove,move
+"nudge cursor left by 20, please",move
+slide pointer down 40px now,move
+slide pointer left 500px quickly,move
+cursor valathu 100 px pannu,move
+can you move mouse left 40 pixels,move
+மவுஸ் கீழே வேகமாக நகர்த்து,move
+stop recording,stop_recording
+quit terminal,close_app
+reset zoom,zoom_reset
+ஒளிர்வை உயர்த்து,brightness_up
+பாயிண்டர் இடது 500 நகர்த்து,move
+இணைப்பு ஐ மெனு மீது இழுத்து விடு,drag_and_drop
+hit backspace,press_key
+பெயிண்ட் திற,open_app
+create new file video.mp4,new_file
+place pointer at top right now,move
+ctrl f press pannu,press_key
+mouse keela 150 pixels move pannu please,move
+drag the folder and drop on the button,drag_and_drop
+open context menu on the textbox,click_right
+எட்ஜ் மூடு,close_app
+redo pannu,redo
+press backspace,press_key
+move cursor to middle corner quickly,move
+pointer valathu 25 pova,move
+ஐகான் மேல் வலது கிளிக்,click_right
+button ah image mela drag drop pannu,drag_and_drop
+enter key ah hit pannu,press_key
+mouse keela 10 pixels move pannu seekiram,move
+cursor mela 500 px pannu,move
+press ctrl z now,press_key
+மவுஸ் வலது சிறிது நகர்த்து,move
+chrome la super hit songs thedu,search_web
+can you move mouse left 5 pixels,move
+image ah tab mela drag drop pannu,drag_and_drop
+input my name is John,type_text
+டீம்ஸ் மூடு,close_app
+மூடிய தாவலை மீண்டும் திற,reopen_tab
+open powershell,open_app
+கூகிளில் சிறந்த லேப்டாப்கள் தேடு,search_web
+visit news.ycombinator.com,open_url
+உரைப்பெட்டி க்கான கான்டெக்ஸ்ட் மெனு திற,click_right
+launch slack,open_app
+சூம் அவுட்,zoom_out
+search for Tamil songs,search_web
+cursor top right corner ku pova,move
+left click on the menu,click_left
+"press the icon, please",click_left
+செக்பாக்ஸ் ஐ தாவல் மீது இழுத்து விடு,drag_and_drop
+சீக்கிரம் பாயிண்டர் மேலே 200 நகர்த்து,move
+vlc ah open pannu,open_app
+nudge cursor left by 75 now,move
+search for cats,search_web
+drag file to radio,drag_and_drop
+visit github.com,open_url
+drag tab to menu,drag_and_drop
+"place pointer at top left, please",move
+start powerpoint,open_app
+இப்போ பாயிண்டர் வலது 15 நகர்த்து,move
+can you input hello world,type_text
+place cursor at 500 100,move
+minimize window quickly,minimize_window
+tab ah folder mela drag drop pannu,drag_and_drop
+save file,save_file
+menu ah image mela drag drop pannu,drag_and_drop
+மவுஸ் இடது 250 பிக்சல்கள் நகர்த்து,move
+alt tab ah hit pannu,press_key
+slide pointer right 15px quickly,move
+start visual studio,open_app
+drag image to link,drag_and_drop
+nudge cursor down by 20,move
+redo,redo
+10% இடதுபக்கம் ஸ்க்ரோல் பண்ணு,scroll_left
+button la double click pannu,double_click
+பட்டன் மேல் கிளிக் பண்ணு,click_left
+release drag on the textbox,drag_end
+மவுஸ் கீழே 20 பிக்சல்கள் நகர்த்து தயவு செய்து,move
+சீக்கிரம் கர்சர் கீழே 200 பிக்சல் நகர்த்து,move
+please slide pointer down 250px,move
+can you slide pointer right 250px,move
+உரை தேடு,find
+இப்போ மவுஸ் இடது 50 பிக்சல்கள் நகர்த்து,move
+stop dragging the checkbox,drag_end
+சீக்கிரம் மவுஸ் இடது 40 பிக்சல்கள் நகர்த்து,move
+please mouse idathu 500 pixels move pannu,move
+please move mouse left 50 pixels,move
+"move mouse to 300,300",move
+இணைப்பு ஐ கோப்பு மீது இழுத்து விடு,drag_and_drop
+drag the tab and drop on the checkbox,drag_and_drop
+drag checkbox to link,drag_and_drop
+mouse mela 30 pixels move pannu,move
+slide pointer right 200px quickly,move
+mouse keela 30 pixels move pannu,move
+"800,300 la click pannu",click_left
+nudge cursor down by 150,move
+"move mouse left 50 pixels, please",move
+"double click at 400,800",double_click
+"double click at 500,300",double_click
+mouse mela 100 pixels move pannu,move
+control y ah hit pannu,press_key
+move mouse up 10 pixels now,move
+chrome la tamil songs thedu,search_web
+search for python tutorials,search_web
+பாயிண்டர் இடது 250 நகர்த்து,move
+right click the tab,click_right
+file save pannu,save_file
+move mouse down 300 pixels now,move
+சீக்கிரம் கர்சர் வலது 40 பிக்சல் நகர்த்து,move
+enter email is test@example.com now,type_text
+சீக்கிரம் மவுஸ் கீழே 5 பிக்சல்கள் நகர்த்து,move
+right click the button,click_right
+open new tab and go to news.ycombinator.com,open_url
+மறுதொடக்கம் செய்,restart
+please slide pointer right 20px,move
+mouse valathu 20 pixels move pannu,move
+place pointer at middle quickly,move
+please nudge cursor left by 100,move
+அமைப்புகள் திற,open_app
+move mouse up 30 pixels quickly,move
+undo,undo
+drag button to file,drag_and_drop
+"nudge cursor down by 75, please",move
+hit ctrl v,press_key
+சீக்கிரம் கர்சர் கீழே 300 பிக்சல் நகர்த்து,move
+ctrl z press pannu,press_key
+click the image quickly,click_left
+scroll right 66 percent,scroll_right
+scroll left 50 percent,scroll_left
+google IPL score,search_web
+slide pointer up 75px now,move
+open file image.png,open_file
+மவுஸ் மேலே ரொம்ப வேகமாக நகர்த்து,move
+கர்சர் வலது 40 பிக்சல் நகர்த்து,move
+"slide pointer down 300px, please",move
+pointer mela 75 pova seekiram,move
+சீக்கிரம் மவுஸ் வலது 15 பிக்சல்கள் நகர்த்து,move
+இணைப்பு ஐ இழுத்து தொடங்கு,drag_start
+right click the menu,click_right
+close outlook,close_app
+hit ctrl c,press_key
+சீக்கிரம் கர்சர் வலது 5 பிக்சல் நகர்த்து,move
+drag the checkbox and drop on the folder,drag_and_drop
+double click the link,double_click
+move mouse left 150 pixels quickly,move
+please switch window,switch_window
+open budget.xlsx from Desktop,open_file
+file mela context menu pannu,click_right
+can you tap the button,click_left
+link ah rendu thadavai click pannu,double_click
+place pointer at center now,move
+terminal ah open pannu,open_app
+search for IPL score,search_web
+place cursor at 300 300,move
+scroll right 50 percent,scroll_right
+mouse keela 100 pixels move pannu,move
+drag the button and drop on the checkbox,drag_and_drop
+please slide pointer down 75px,move
+மெனு ஐ இழுத்ததை நிறுத்து,drag_end
+கன்ட்ரோல் S ஐ அழுத்து,press_key
+kizha varaikum scroll pannu,scroll_to_bottom
+pointer valathu 100 pova seekiram,move
+cursor idathu 5 px pannu seekiram,move
+cursor idathu 500 px pannu seekiram,move
+cursor idathu 300 px pannu ippove,move
+nudge cursor down by 20 now,move
+pointer mela 250 pova ippove,move
+screen capture pannu,take_screenshot
+"write address line one, please",type_text
+ரேடியோ க்கான கான்டெக்ஸ்ட் மெனு திற,click_right
+next song podu,next_track
+launch notepad,open_app
+drag textbox to link,drag_and_drop
+செக்பாக்ஸ் ஐ கோப்பு மீது இழுத்து விடு,drag_and_drop
+cursor valathu 50 px pannu please,move
+இப்போ பாயிண்டர் இடது 250 நகர்த்து,move
+tap the file quickly,click_left
+decrease brightness,brightness_down
+scroll to 20 percent,scroll_up
+எக்செல் மூடு,close_app
+teams ah close pannu,close_app
+open notes.txt from Pictures,open_file
+செக்பாக்ஸ் ஐ இழுத்து தொடங்கு,drag_start
+"double click at 300,200",double_click
+can you type my name is John,type_text
+textbox ah image mela drag drop pannu,drag_and_drop
+nudge cursor up by 300 now,move
+"move mouse down 75 pixels, please",move
+exit visual studio,close_app
+சீக்கிரம் கர்சர் கீழே 150 பிக்சல் நகர்த்து,move
+drag the folder and drop on the image,drag_and_drop
+ஐகான் ஐ கோப்புறை மீது இழுத்து விடு,drag_and_drop
+can you slide pointer left 40px,move
+link la drag stop pannu,drag_end
+cursor valathu 500 px pannu,move
+இப்போ கர்சர் மேலே 200 பிக்சல் நகர்த்து,move
+"double click at 1000,600",double_click
+send ctrl t,press_key
+search for best laptops 2025,search_web
+மெனு மேல் கிளிக் பண்ணு,click_left
+calculator ah open pannu,open_app
+"1200,800 இல் கிளிக் பண்ணு",click_left
+slide pointer right 150px quickly,move
+"move mouse down 100 pixels, please",move
+nudge cursor right by 10 now,move
+என் பெயர் ஜான் டைப் பண்ணு,type_text
+change window now,switch_window
+textbox ah rendu thadavai click pannu,double_click
+slide pointer up 300px now,move
+please tap the checkbox,click_left
+stop dragging the icon,drag_end
+move mouse down 15 pixels quickly,move
+actual size,zoom_reset
+type thank you,type_text
+please move cursor to middle corner,move
+start zoom,open_app
+mouse valathu slow ah move pannu,move
+slide pointer up 50px now,move
+scroll down 10 percent,scroll_down
+close slack,close_app
+window minimize pannu,minimize_window
+please slide pointer right 5px,move
+ஸ்லாக் திற,open_app
+கோப்புறை க்கான கான்டெக்ஸ்ட் மெனு திற,click_right
+press ctrl x now,press_key
+"double click at 200,200",double_click
+move mouse right 30 pixels now,move
+open file,open_file
+outlook ah close pannu,close_app
+open report.docx from Music,open_file
+"500,200 இல் கிளிக் பண்ணு",click_left
+write good morning now,type_text
+வேர்ட் திற,open_app
+drag the button and drop on the folder,drag_and_drop
+input meeting at 5 pm,type_text
+restore window quickly,restore_window
+hit home,press_key
+கூகிளில் சென்னை வானிலை தேடு,search_web
+cursor valathu 250 px pannu,move
+can you slide pointer up 500px,move
+drag the link and drop on the menu,drag_and_drop
+file ah folder mela drag drop pannu,drag_and_drop
+youtube.com திற,open_url
+pointer mela 100 pova,move
+input good morning,type_text
+கர்சர் இடது 400 பிக்சல் நகர்த்து தயவு செய்து,move
+button ah menu mela drag drop pannu,drag_and_drop
+slide pointer up 300px,move
+"double click at 400,300",double_click
+volume up,volume_up
+"nudge cursor left by 40, please",move
+இப்போ கர்சர் மேலே 10 பிக்சல் நகர்த்து,move
+replace hello with world,replace
+google la weather in chennai search pannu,search_web
+"800,200 இல் கிளிக் பண்ணு",click_left
+can you write thank you,type_text
+விஎஸ் கோடு திற,open_app
+release drag on the radio,drag_end
+புதிய கோப்பு,new_file
+please pointer mela 15 pova,move
+left click on the textbox quickly,click_left
+move mouse to the middle,move
+மவுஸ் வலது 30 பிக்சல்கள் நகர்த்து தயவு செய்து,move
+"tap the folder, please",click_left
+move mouse right very fast,move
+image la drag stop pannu,drag_end
+hello world nu type pannu,type_text
+can you move mouse to the bottom right,move
+உரைப்பெட்டி மேல் கிளிக் பண்ணு,click_left
+cursor keela 75 px pannu ippove,move
+please tap the link,click_left
+can you input email is test@example.com,type_text
+launch vlc,open_app
+start screen recording,record_screen
+restore window now,restore_window
+"nudge cursor left by 500, please",move
+cursor mela 5 px pannu ippove,move
+slide pointer up 150px quickly,move
+move mouse left 100 pixels now,move
+window ah switch pannu,switch_window
+படம் மீது இடது கிளிக்,click_left
+open notes.txt from Downloads,open_file
+cursor idathu 75 px pannu please,move
+சீக்கிரம் கர்சர் கீழே 40 பிக்சல் நகர்த்து,move
+right click the icon,click_right
+slide pointer right 10px quickly,move
+drag the button and drop on the tab,drag_and_drop
+quit paint,close_app
+scroll down 1 pages,scroll_down
+தாவல் ஐ மெனு மீது இழுத்து விடு,drag_and_drop
+கர்சர் இடது 75 பிக்சல் நகர்த்து,move
+can you nudge cursor right by 30,move
+right click the folder,click_right
+"slide pointer left 50px, please",move
+quit explorer,close_app
+create new file song.mp3,new_file
+create new folder in Music,new_file
+move mouse left 5 pixels,move
+double click the tab,double_click
+slide pointer right 25px,move
+next tab ku po,next_tab
+சீக்கிரம் மவுஸ் வலது 20 பிக்சல்கள் நகர்த்து,move
+move mouse down 25 pixels,move
+launch paint,open_app
+100% வலதுபக்கம் ஸ்க்ரோல் பண்ணு,scroll_right
+open budget.xlsx from Pictures,open_file
+write my name is John quickly,type_text
+"write good morning, please",type_text
+icon ah link mela drag drop pannu,drag_and_drop
+lock computer,lock
+send escape,press_key
+link mela context menu pannu,click_right
+move file image.png to Pictures,drag_and_drop
+nudge cursor down by 75 quickly,move
+can you slide pointer up 15px,move
+search youtube.com for docs,search_web
+சீக்கிரம் கர்சர் இடது 40 பிக்சல் நகர்த்து,move
+menu ah tab mela drag drop pannu,drag_and_drop
+75% வலதுபக்கம் ஸ்க்ரோல் பண்ணு,scroll_right
+left click on the icon quickly,click_left
+button la right click pannu,click_right
+create new file budget.xlsx,new_file
+தாவல் மேல் டபுள் கிளிக் பண்ணு,double_click
+mouse idathu konjam move pannu,move
+சீக்கிரம் மவுஸ் கீழே 250 பிக்சல்கள் நகர்த்து,move
+மவுஸ் கீழே 20 பிக்சல்கள் நகர்த்து,move
+textbox la right click pannu,click_right
+save file video.mp4,save_file
+please cursor mela 200 px pannu,move
+open file notes.txt,open_file
+இப்போ கர்சர் மேலே 400 பிக்சல் நகர்த்து,move
+zoom konjam podu,zoom_in
+slide pointer down 25px now,move
+move mouse right 40 pixels quickly,move
+tap the tab now,click_left
+open video.mp4 from Projects,open_file
+"1000,600 la click pannu",click_left
+பின்னோக்கி செல்,go_back
+send alt tab,press_key
+please slide pointer left 300px,move
+tab la double click pannu,double_click
+open notes.txt from Projects,open_file
+கர்சர் கீழே 50 பிக்சல் நகர்த்து,move
+go to position 500 300,move
+control c ah hit pannu,press_key
+"left click on the button, please",click_left
+இப்போ கர்சர் கீழே 5 பிக்சல் நகர்த்து,move
+க்ரோமில் இன்றைய வானிலை தேடு,search_web
+brightness a ethu,brightness_up
+open settings,open_app
+கமாண்ட் ப்ராம்ப்ட் திற,open_app
+word ah close pannu,close_app
+mouse idathu 25 pixels move pannu please,move
+drag radio to file,drag_and_drop
+விசுவல் ஸ்டுடியோ திற,open_app
+பக்கத்தின் மேலே செல்,scroll_to_top
+link ah drag start pannu,drag_start
+ஐகான் ஐ இழுத்து தொடங்கு,drag_start
+"double click at 800,600",double_click
+பட்டன் க்கான கான்டெக்ஸ்ட் மெனு திற,click_right
+can you nudge cursor right by 100,move
+"right click at 200,200",click_right
+சீக்கிரம் கர்சர் கீழே 100 பிக்சல் நகர்த்து,move
+exit slack,close_app
+"click the menu, please",click_left
+search for machine learning basics,search_web
+"400,100 இல் கிளிக் பண்ணு",click_left
+open budget.xlsx from Videos,open_file
+cursor idathu 300 px pannu,move
+mouse idathu 5 pixels move pannu seekiram,move
+"slide pointer down 15px, please",move
+இப்போ மவுஸ் கீழே 15 பிக்சல்கள் நகர்த்து,move
+"nudge cursor right by 50, please",move
+mouse valathu 150 pixels move pannu please,move
+exit powerpoint,close_app
+"300,100 இல் கிளிக் பண்ணு",click_left
+சீக்கிரம் மவுஸ் வலது 50 பிக்சல்கள் நகர்த்து,move
+pointer bottom right la vai,move
+press ctrl o,press_key
+ஐகான் மேல் டபுள் கிளிக் பண்ணு,double_click
+please move mouse down 100 pixels,move
+"right click at 500,800",click_right
+file la drag stop pannu,drag_end
+cursor valathu 20 px pannu,move
+find report.docx,find
+move file notes.txt to Downloads,drag_and_drop
+சீக்கிரம் கர்சர் கீழே 15 பிக்சல் நகர்த்து,move
+move mouse left 150 pixels now,move
+ஐகான் ஐ பட்டன் மீது இழுத்து விடு,drag_and_drop
+"move mouse to 1000,800",move
+"200,200 இல் கிளிக் பண்ணு",click_left
+"100,600 இல் கிளிக் பண்ணு",click_left
+folder ah press pannu,click_left
+கூகிளில் இன்றைய வானிலை தேடு,search_web
+scroll up 3 pages,scroll_up
+மாற்றீடு செய்,replace
+mouse keela 15 pixels move pannu,move
+ரேடியோ மேல் டபுள் கிளிக் பண்ணு,double_click
+scroll left 66 percent,scroll_left
+ஸ்கிரீன் ஷாட் எடு,take_screenshot
+start notepad,open_app
+cursor keela 150 px pannu seekiram,move
+brightness a kura,brightness_down
+இப்போ பாயிண்டர் மேலே 10 நகர்த்து,move
+tap ctrl s,press_key
+"right click at 800,600",click_right
+image ah icon mela drag drop pannu,drag_and_drop
+window restore pannu,restore_window
+google la nalla restaurants search pannu,search_web
+google la python basics search pannu,search_web
+scroll left 75 percent,scroll_left
+கணக்குப்பொறி திற,open_app
+செக்பாக்ஸ் க்கான கான்டெக்ஸ்ட் மெனு திற,click_right
+please slide pointer down 500px,move
+please cursor keela 100 px pannu,move
+90% வலதுபக்கம் ஸ்க்ரோல் பண்ணு,scroll_right
+scroll down 66 percent,scroll_down
+scroll 33% of page,scroll_up
+ஐகான் ஐ இணைப்பு மீது இழுத்து விடு,drag_and_drop
+இப்போ பாயிண்டர் கீழே 100 நகர்த்து,move
+"slide pointer up 20px, please",move
+can you maximize window,maximize_window
+"double click at 300,300",double_click
+ஸ்பாட்டிஃபை திற,open_app
+win d press pannu,press_key
+start dragging the tab,drag_start
+please tap the tab,click_left
+சீக்கிரம் கர்சர் மேலே 100 பிக்சல் நகர்த்து,move
+முன்னோக்கி செல்,go_forward
+இப்போ பாயிண்டர் கீழே 500 நகர்த்து,move
+scroll to 33 percent,scroll_up
+open calculator,open_app
+90% இடதுபக்கம் ஸ்க்ரோல் பண்ணு,scroll_left
+nudge cursor right by 250,move
+press the radio quickly,click_left
+start spotify,open_app
+tap the file,click_left
+input thank you,type_text
+கூகிளில் தமிழ் பாடல்கள் தேடு,search_web
+mouse valathu 5 pixels move pannu ippove,move
+please mouse valathu 25 pixels move pannu,move
+சீக்கிரம் மவுஸ் வலது 200 பிக்சல்கள் நகர்த்து,move
+இணைப்பு ஐ இரண்டு முறை கிளிக் செய்,double_click
+please nudge cursor left by 50,move
+செக்பாக்ஸ் ஐ கோப்புறை மீது இழுத்து விடு,drag_and_drop
+please slide pointer up 50px,move
+"click the tab, please",click_left
+"slide pointer up 500px, please",move
+can you move mouse down 20 pixels,move
+chrome la pasanga cartoon thedu,search_web
+சீக்கிரம் கர்சர் இடது 75 பிக்சல் நகர்த்து,move
+textbox ah file mela drag drop pannu,drag_and_drop
+பேஜ் அப் ஐ அழுத்து,press_key
+release drag on the icon,drag_end
+send ctrl y,press_key
+"1000,300 la click pannu",click_left
+type hello world quickly,type_text
+double click the icon,double_click
+can you move mouse up 5 pixels,move
+"right click at 400,800",click_right
+open explorer,open_app
+move mouse down 300 pixels quickly,move
+start explorer,open_app
+enter hello world now,type_text
+nudge cursor down by 250,move
+சீக்கிரம் பாயிண்டர் இடது 5 நகர்த்து,move
+சீக்கிரம் பாயிண்டர் கீழே 400 நகர்த்து,move
+radio ah press pannu,click_left
+slide pointer up 25px now,move
+word ah open pannu,open_app
+move mouse up 50 pixels now,move
+capture screen,take_screenshot
+hit ctrl f,press_key
+move mouse up 250 pixels,move
+படம் மேல் வலது கிளிக்,click_right
+go to wikipedia.org,open_url
+launch calculator,open_app
+drag the radio and drop on the image,drag_and_drop
+"right click at 1200,100",click_right
+இணைப்பு மேல் வலது கிளிக்,click_right
+mouse idathu 15 pixels move pannu,move
+கோப்பு க்கான கான்டெக்ஸ்ட் மெனு திற,click_right
+open context menu on the image,click_right
+page fulla keela scroll pannu,scroll_down
+கர்சர் வலது 10 பிக்சல் நகர்த்து,move
+alt tab press pannu,press_key
+"move mouse to the top left, please",move
+slide pointer up 15px,move
+வெட்டு,cut
+நன்றி டைப் பண்ணு,type_text
+drag checkbox to icon,drag_and_drop
+உரைப்பெட்டி ஐ செக்பாக்ஸ் மீது இழுத்து விடு,drag_and_drop
+open vlc,open_app
+படம் ஐ பட்டன் மீது இழுத்து விடு,drag_and_drop
+slide pointer right 100px now,move
+scroll down 3 pages,scroll_down
+சீக்கிரம் பாயிண்டர் வலது 30 நகர்த்து,move
+சீக்கிரம் கர்சர் மேலே 250 பிக்சல் நகர்த்து,move
+mouse valathu 20 pixels move pannu please,move
+பாயிண்டர் வலது 400 நகர்த்து தயவு செய்து,move
+cursor idathu 200 px pannu ippove,move
+left click on the tab,click_left
+search python tutorials in chrome,search_web
+கர்சர் மேலே 500 பிக்சல் நகர்த்து தயவு செய்து,move
+go to top of page,scroll_to_top
+can you type meeting at 5 pm,type_text
+double click the checkbox,double_click
+slide pointer right 300px quickly,move
+click the button now,click_left
+can you restore window,restore_window
+chrome la cricket score thedu,search_web
+launch spotify,open_app
+wikipedia.org திற,open_url
+can you move cursor to top right corner,move
+pointer mela 400 pova seekiram,move
+என் மின்னஞ்சல் test@example.com எழுதவும்,type_text
+open notepad,open_app
+மவுஸ் இடது 500 பிக்சல்கள் நகர்த்து தயவு செய்து,move
+open file budget.xlsx,open_file
+இப்போ பாயிண்டர் கீழே 400 நகர்த்து,move
+can you nudge cursor down by 500,move
+உரைப்பெட்டி ஐ ரேடியோ மீது இழுத்து விடு,drag_and_drop
+input email is test@example.com now,type_text
+launch zoom,open_app
+start dragging the textbox,drag_start
+tap ctrl c,press_key
+சீக்கிரம் பாயிண்டர் வலது 250 நகர்த்து,move
+minimize window now,minimize_window
+cut,cut
+place cursor at 300 600,move
+tab ah close pannu,close_tab
+spotify ah open pannu,open_app
+drag the file and drop on the link,drag_and_drop
+drag menu to icon,drag_and_drop
+tab ah rendu thadavai click pannu,double_click
+கோப்பு ஐ ரேடியோ மீது இழுத்து விடு,drag_and_drop
+move mouse right 50 pixels,move
+zoom ah open pannu,open_app
+start dragging the checkbox,drag_start
+nudge cursor left by 20,move
+slide pointer right 50px quickly,move
+open by double clicking the textbox,double_click
+இணைப்பு மேல் கிளிக் பண்ணு,click_left
+tap the menu now,click_left
+start vscode,open_app
+write email is test@example.com now,type_text
+launch powershell,open_app
+கர்சர் மேலே 500 பிக்சல் நகர்த்து,move
+மவுஸ் வலது 200 பிக்சல்கள் நகர்த்து,move
+write hello world quickly,type_text
+"nudge cursor left by 25, please",move
+open Documents folder,open_file
+pointer keela 20 pova,move
+"100,800 la click pannu",click_left
+"500,600 இல் கிளிக் பண்ணு",click_left
+move file report.docx to Music,drag_and_drop
+start dragging the menu,drag_start
+open new tab and go to youtube.com,open_url
+பவர் பொயிண்ட் மூடு,close_app
+move mouse left 20 pixels,move
+drag link to file,drag_and_drop
+"nudge cursor up by 200, please",move
+exit excel,close_app
+enter thank you quickly,type_text
+go to stackoverflow.com,open_url
+text ah find pannu,find
+please cursor keela 15 px pannu,move
+open context menu on the icon,click_right
+உரைப்பெட்டி ஐ இழுத்ததை நிறுத்து,drag_end
+cursor idathu 250 px pannu please,move
+folder la double click pannu,double_click
+double click the file,double_click
+சீக்கிரம் மவுஸ் இடது 500 பிக்சல்கள் நகர்த்து,move
+slack ah close pannu,close_app
+"nudge cursor down by 20, please",move
+"type address line one, please",type_text
+please cursor idathu 100 px pannu,move
+open context menu on the checkbox,click_right
+stop dragging the file,drag_end
+move mouse left 400 pixels now,move
+mute pannu,mute
+vlc ah close pannu,close_app
+please cursor idathu 40 px pannu,move
+open new tab and go to reddit.com,open_url
+control y ah press pannu,press_key
+drag menu to image,drag_and_drop
+move mouse left 30 pixels quickly,move
+place pointer at bottom left quickly,move
+zoom in,zoom_in
+விண்டோவை மீட்டெடு,restore_window
+scroll 75% of page,scroll_down
+search reddit.com for docs,search_web
+mouse keela 40 pixels move pannu seekiram,move
+press end,press_key
+"click at 800,100",click_left
+open by double clicking the file,double_click
+pointer idathu 10 pova,move
+right click the file,click_right
+please pointer mela 150 pova,move
+drag the link and drop on the radio,drag_and_drop
+can you tap the file,click_left
+enter good morning now,type_text
+scroll left 10 percent,scroll_left
+close powerpoint,close_app
+nudge cursor left by 400 now,move
+press ctrl f now,press_key
+stop dragging the menu,drag_end
+nudge cursor right by 150 now,move
+move mouse right 500 pixels quickly,move
+இப்போ மவுஸ் கீழே 30 பிக்சல்கள் நகர்த்து,move
+drag link to checkbox,drag_and_drop
+go to position 1200 200,move
+open file slides.pptx,open_file
+write email is test@example.com,type_text
+close explorer,close_app
+cursor valathu 5 px pannu seekiram,move
+ரேடியோ ஐ மெனு மீது இழுத்து விடு,drag_and_drop
+mouse mela 150 pixels move pannu,move
+go to position 500 200,move
+open notes.txt from Documents,open_file
+please move mouse up 500 pixels,move
+can you slide pointer up 200px,move
+can you slide pointer down 5px,move
+பாயிண்டர் இடது 15 நகர்த்து,move
+place cursor at 400 200,move
+google news,search_web
+please move mouse down 50 pixels,move
+go to position 800 800,move
+க்ரோமில் செய்திகள் தேடு,search_web
+move mouse left 250 pixels now,move
+nudge cursor left by 300,move
+move mouse left 5 pixels now,move
+move mouse up 200 pixels now,move
+can you move mouse up 100 pixels,move
+move file report.docx to Videos,drag_and_drop
+மெனு ஐ ஐகான் மீது இழுத்து விடு,drag_and_drop
+new file,new_file
+cursor valathu 20 px pannu ippove,move
+சீக்கிரம் மவுஸ் கீழே 15 பிக்சல்கள் நகர்த்து,move
+exit vscode,close_app
+"click at 300,600",click_left
+please type good morning,type_text
+go to position 1000 300,move
+search news.ycombinator.com for docs,search_web
+mouse valathu 5 pixels move pannu please,move
+cmd ah open pannu,open_app
+move mouse up 25 pixels,move
+radio mela left click pannu,click_left
+maximize window now,maximize_window
+pointer keela 30 pova,move
+quit teams,close_app
+google weather today,search_web
+ஐகான் ஐ மெனு மீது இழுத்து விடு,drag_and_drop
+move mouse up 40 pixels quickly,move
+"1000,300 இல் கிளிக் பண்ணு",click_left
+can you slide pointer left 10px,move
+left click on the link quickly,click_left
+ஃபைல் எக்ஸ்ப்ளோரர் திற,open_app
+கணினியை பூட்டு,lock
+சீக்கிரம் மவுஸ் இடது 25 பிக்சல்கள் நகர்த்து,move
+"click at 1200,800",click_left
+checkbox la double click pannu,double_click
+முந்தைய பாடல்,previous_track
+move file slides.pptx to Downloads,drag_and_drop
+move mouse up 100 pixels,move
+release drag on the button,drag_end
+menu ah rendu thadavai click pannu,double_click
+கர்சர் இடது 20 பிக்சல் நகர்த்து தயவு செய்து,move
+powershell ah open pannu,open_app
+"500,100 இல் கிளிக் பண்ணு",click_left
+"click the folder, please",click_left
+enter email is test@example.com,type_text
+press the icon now,click_left
+please pointer keela 40 pova,move
+"input hello world, please",type_text
+கோப்பு மேல் வலது கிளிக்,click_right
+மவுஸை மேல் இடது கொண்டு போ,move
+open notes.txt from Desktop,open_file
+move mouse right 100 pixels quickly,move
+previous track,previous_track
+mouse mela 150 pixels move pannu ippove,move
+please nudge cursor left by 5,move
+please press the link,click_left
+pointer valathu 400 pova please,move
+"move mouse right 20 pixels, please",move
+double click the menu,double_click
+nudge cursor right by 40 now,move
+quit calculator,close_app
+release drag on the folder,drag_end
+படம் ஐ இரண்டு முறை கிளிக் செய்,double_click
+"input good morning, please",type_text
+enter address line one now,type_text
+இப்போ மவுஸ் கீழே 500 பிக்சல்கள் நகர்த்து,move
+enter meeting at 5 pm now,type_text
+open Videos folder,open_file
+play,play_media
+mouse mela 75 pixels move pannu seekiram,move
+press the tab quickly,click_left
+exit zoom,close_app
+screenshot eduthu,take_screenshot
+stop dragging the link,drag_end
+please tap the file,click_left
+control x ah press pannu,press_key
+"move mouse to 100,600",move
+file ah drag start pannu,drag_start
+mouse idathu 400 pixels move pannu please,move
+scroll up 1 pages,scroll_up
+cursor valathu 200 px pannu please,move
+open song.mp3 from Downloads,open_file
+mouse mela 200 pixels move pannu seekiram,move
+"move mouse left 15 pixels, please",move
+தாவல் க்கான கான்டெக்ஸ்ட் மெனு திற,click_right
+open terminal,open_app
+type address line one quickly,type_text
+send end,press_key
+please input my name is John,type_text
+pointer keela 400 pova please,move
+mouse valathu 30 pixels move pannu seekiram,move
+சீக்கிரம் பாயிண்டர் மேலே 300 நகர்த்து,move
+open Music folder,open_file
+quit settings,close_app
+double click the radio,double_click
+place cursor at 500 800,move
+drag the tab and drop on the button,drag_and_drop
+go to github.com,open_url
+pointer idathu 400 pova ippove,move
+"enter my name is John, please",type_text
+ரேடியோ ஐ இழுத்து தொடங்கு,drag_start
+pudhu tab open pannu,new_tab
+மவுஸ் மேலே 200 பிக்சல்கள் நகர்த்து தயவு செய்து,move
+mattru undo pannu,undo
+logout pannu,logout
+search health tips in chrome,search_web
+ctrl y ஐ அழுத்து,press_key
+search google.com for docs,search_web
+calculator ah close pannu,close_app
+பாயிண்டர் மேலே 15 நகர்த்து,move
+press the link quickly,click_left
+tap backspace,press_key
+drag the menu and drop on the folder,drag_and_drop
+drag the icon and drop on the textbox,drag_and_drop
+go to position 200 600,move
+file mela left click pannu,click_left
+open video.mp4 from Videos,open_file
+tap enter,press_key
+"right click at 800,800",click_right
+begin drag on the image,drag_start
+தாவல் ஐ பட்டன் மீது இழுத்து விடு,drag_and_drop
+tap the icon quickly,click_left
+please mouse idathu 250 pixels move pannu,move
+type my name is John,type_text
+nudge cursor left by 250 quickly,move
+please slide pointer up 400px,move
+pointer keela 50 pova seekiram,move
+file ah rendu thadavai click pannu,double_click
+"double click at 1200,600",double_click
+move file image.png to Desktop,drag_and_drop
+ரேடியோ ஐ இழுத்ததை நிறுத்து,drag_end
+"input thank you, please",type_text
+"slide pointer down 50px, please",move
+pointer mela 25 pova,move
+start dragging the image,drag_start
+open image.png from Music,open_file
+exit edge,close_app
+மெனு மேல் டபுள் கிளிக் பண்ணு,double_click
+please nudge cursor right by 15,move
+பாயிண்டர் கீழே 30 நகர்த்து,move
+mouse valathu 500 pixels move pannu ippove,move
+move mouse down 400 pixels quickly,move
+radio la right click pannu,click_right
+move mouse up 150 pixels quickly,move
+mouse idathu 400 pixels move pannu,move
+exit notepad,close_app
+link la double click pannu,double_click
+switch window,switch_window
+type meeting at 5 pm quickly,type_text
+start teams,open_app
+எக்செல் திற,open_app
+edge ah open pannu,open_app
+slide pointer up 75px,move
+கோப்புறை ஐ இரண்டு முறை கிளிக் செய்,double_click
+close window,close_app
+begin drag on the radio,drag_start
+chrome la python basics thedu,search_web
+control z ah hit pannu,press_key
+slide pointer left 400px,move
+menu ah drag start pannu,drag_start
+slide pointer left 50px,move
+go to google.com,open_url
+can you slide pointer down 100px,move
+"double click at 300,600",double_click
+hit ctrl t,press_key
+cursor keela 50 px pannu,move
+pointer keela 50 pova ippove,move
+can you input meeting at 5 pm,type_text
+quit zoom,close_app
+20% இடதுபக்கம் ஸ்க்ரோல் பண்ணு,scroll_left
+open youtube.com,open_url
+"move mouse right 75 pixels, please",move
+pointer keela 20 pova please,move
+mouse mela 15 pixels move pannu please,move
+pointer mela 25 pova ippove,move
+search for news,search_web
+open cmd,open_app
+can you enter email is test@example.com,type_text
+press ctrl w,press_key
+click the image,click_left
+மெனு க்கான கான்டெக்ஸ்ட் மெனு திற,click_right
+"double click at 500,100",double_click
+slide pointer down 30px,move
+please mouse idathu 20 pixels move pannu,move
+search best laptops 2025 in chrome,search_web
+select all,select_all
+open new tab and go to wikipedia.org,open_url
+google.com open pannu,open_url
+பட்டன் ஐ இழுத்து தொடங்கு,drag_start
+open file video.mp4,open_file
+place cursor at 1200 800,move
+please place pointer at middle,move
+"move mouse left 400 pixels, please",move
+hello world nu ezhuthu,type_text
+please move mouse up 40 pixels,move
+nudge cursor right by 10,move
+drag the checkbox and drop on the tab,drag_and_drop
+பவர்ஷெல் மூடு,close_app
+launch teams,open_app
+folder la right click pannu,click_right
+"1000,800 இல் கிளிக் பண்ணு",click_left
+கோப்புறை ஐ கோப்பு மீது இழுத்து விடு,drag_and_drop
+nudge cursor right by 100,move
+can you nudge cursor left by 400,move
+google pizza near me,search_web
+mouse mela 100 pixels move pannu ippove,move
+ஒலி அளவு உயர்த்து,volume_up
+search for weather today,search_web
+இணைப்பு க்கான கான்டெக்ஸ்ட் மெனு திற,click_right
+go to position 500 600,move
+தாவல் ஐ இழுத்ததை நிறுத்து,drag_end
+மவுஸ் கீழே 400 பிக்சல்கள் நகர்த்து தயவு செய்து,move
+"move mouse up 5 pixels, please",move
+பட்டன் ஐ ரேடியோ மீது இழுத்து விடு,drag_and_drop
+move mouse left 25 pixels now,move
+start outlook,open_app
+pointer valathu 50 pova,move
+can you write meeting at 5 pm,type_text
+open file song.mp3,open_file
+maximize window quickly,maximize_window
+"double click at 300,100",double_click
+50% வலதுபக்கம் ஸ்க்ரோல் பண்ணு,scroll_right
+விஎஸ் கோடு மூடு,close_app
+ella select pannu,select_all
+cursor idathu 100 px pannu seekiram,move
+please nudge cursor left by 150,move
+"double click at 800,300",double_click
+"click the image, please",click_left
+nudge cursor up by 10 now,move
+nudge cursor left by 30 quickly,move
+vscode ah open pannu,open_app
+search pizza near me in chrome,search_web
+link ah menu mela drag drop pannu,drag_and_drop
+பாயிண்டர் வலது 400 நகர்த்து,move
+place cursor at 1000 800,move
+cursor mela 150 px pannu ippove,move
+scroll right 10 percent,scroll_right
+type email is test@example.com now,type_text
+move mouse to the top right quickly,move
+20% வலதுபக்கம் ஸ்க்ரோல் பண்ணு,scroll_right
+ctrl s press pannu,press_key
+press enter,press_key
+"300,300 la click pannu",click_left
+scroll left 100 percent,scroll_left
+கோப்பு மேல் டபுள் கிளிக் பண்ணு,double_click
+close window quickly,close_app
+mouse keela 50 pixels move pannu seekiram,move
+ரேடியோ மேல் கிளிக் பண்ணு,click_left
+க்ரோமில் கிரிக்கெட் புள்ளிகள் தேடு,search_web
+மவுஸ் இடது 300 பிக்சல்கள் நகர்த்து,move
+icon ah image mela drag drop pannu,drag_and_drop
+இப்போ கர்சர் மேலே 40 பிக்சல் நகர்த்து,move
+cursor valathu 15 px pannu please,move
+drag the button and drop on the textbox,drag_and_drop
+send backspace,press_key
+"400,800 la click pannu",click_left
+input meeting at 5 pm now,type_text
+stop dragging the button,drag_end
+visit google.com,open_url
+காலை வணக்கம் டைப் பண்ணு,type_text
+please mouse valathu 500 pixels move pannu,move
+drag textbox to tab,drag_and_drop
+drag tab to folder,drag_and_drop
+பட்டன் ஐ மெனு மீது இழுத்து விடு,drag_and_drop
+start edge,open_app
+tab la right click pannu,click_right
+move mouse up 15 pixels,move
+stackoverflow.com திற,open_url
+க்ரோமில் சுகாதார குறிப்புகள் தேடு,search_web
+folder mela context menu pannu,click_right
+save file budget.xlsx,save_file
+quit word,close_app
+mouse mela 300 pixels move pannu ippove,move
+exit terminal,close_app
+cursor mela 150 px pannu seekiram,move
+"double click at 400,200",double_click
+"right click at 1200,300",click_right
+"press the tab, please",click_left
+pointer mela 15 pova seekiram,move
+type hello world now,type_text
+search weather today in chrome,search_web
+இப்போ மவுஸ் வலது 100 பிக்சல்கள் நகர்த்து,move
+tap end,press_key
+move file image.png to Videos,drag_and_drop
+open report.docx from Documents,open_file
+move file report.docx to Pictures,drag_and_drop
+input address line one quickly,type_text
+ஃபைல் எக்ஸ்ப்ளோரர் மூடு,close_app
+drag the file and drop on the icon,drag_and_drop
+pointer idathu 5 pova,move
+"1000,100 இல் கிளிக் பண்ணு",click_left
+write address line one,type_text
+cursor keela 300 px pannu ippove,move
+மேலே ஸ்க்ரோல் பண்ணு,scroll_up
+close paint,close_app
+go to position 400 300,move
+checkbox ah drag start pannu,drag_start
+scroll right 25 percent,scroll_right
+கர்சர் மேலே 250 பிக்சல் நகர்த்து தயவு செய்து,move
+cursor keela 40 px pannu please,move
+படம் ஐ ஐகான் மீது இழுத்து விடு,drag_and_drop
+can you move mouse up 150 pixels,move
+"double click at 1200,200",double_click
+அனைத்தையும் தேர்வு செய்,select_all
+press the button now,click_left
+pudhu file create pannu,new_file
+stop dragging the tab,drag_end
+"double click at 800,100",double_click
+munadi po,go_forward
+scroll up 5 lines,scroll_up
+place cursor at 1200 300,move
+drag the textbox and drop on the link,drag_and_drop
+slide pointer down 200px quickly,move
+mouse idathu 300 pixels move pannu please,move
+pointer mela 5 pova seekiram,move
+"right click at 300,600",click_right
+nudge cursor up by 150 quickly,move
+100% இடதுபக்கம் ஸ்க்ரோல் பண்ணு,scroll_left
+tab ah drag start pannu,drag_start
+open budget.xlsx from Downloads,open_file
+escape key ah hit pannu,press_key
+press alt tab,press_key
+பட்டன் மேல் டபுள் கிளிக் பண்ணு,double_click
+"double click at 100,800",double_click
+left click on the button,click_left
+scroll to 25 percent,scroll_up
+can you move cursor to middle corner,move
+மெனு ஐ உரைப்பெட்டி மீது இழுத்து விடு,drag_and_drop
+open vscode,open_app
+folder ah drag start pannu,drag_start
+paint ah close pannu,close_app
+mouse mela 400 pixels move pannu please,move
+pointer idathu 5 pova please,move
+பாயிண்டர் வலது 30 நகர்த்து,move
+டீம்ஸ் திற,open_app
+scroll up 10 lines,scroll_up
+hit space,press_key
+press the folder quickly,click_left
+மவுஸ் வலது 300 பிக்சல்கள் நகர்த்து தயவு செய்து,move
+can you tap the image,click_left
+start terminal,open_app
+பட்டன் மேல் வலது கிளிக்,click_right
+adha radio la click pannu,click_left
+"change window, please",switch_window
+edge ah close pannu,close_app
+press delete,press_key
+ctrl t ஐ அழுத்து,press_key
+quit vscode,close_app
+கன்ட்ரோல் எக்ஸ் ஐ அழுத்து,press_key
+start settings,open_app
+can you move mouse down 10 pixels,move
+cursor idathu 30 px pannu please,move
+புதிய தாவலைத் திற,new_tab
+scroll 90% of page,scroll_down
+reddit.com திற,open_url
+moodu pocha tab ai reopen pannu,reopen_tab
+hit tab,press_key
+double click the button,double_click
+scroll up 75 percent,scroll_up
+mouse idathu 200 pixels move pannu ippove,move
+can you move mouse to the center,move
+open google.com,open_url
+செக்பாக்ஸ் மேல் வலது கிளிக்,click_right
+open paint,open_app
+open Pictures folder,open_file
+please pointer keela 150 pova,move
+"move mouse left 150 pixels, please",move
+click the icon now,click_left
+scroll 20% of page,scroll_up
+close excel,close_app
+google.com திற,open_url
+move cursor to bottom left corner quickly,move
+கர்சர் இடது 25 பிக்சல் நகர்த்து,move
+please nudge cursor down by 75,move
+google cats,search_web
+zoom konjam aatru,zoom_out
+search machine learning basics in chrome,search_web
+launch terminal,open_app
+move mouse down 500 pixels quickly,move
+25% இடதுபக்கம் ஸ்க்ரோல் பண்ணு,scroll_left
+scroll left 33 percent,scroll_left
+"nudge cursor down by 150, please",move
+சீக்கிரம் பாயிண்டர் இடது 50 நகர்த்து,move
+cursor valathu 5 px pannu please,move
+drag file to icon,drag_and_drop
+drag textbox to icon,drag_and_drop
+go to youtube.com,open_url
+launch visual studio,open_app
+please mouse idathu 50 pixels move pannu,move
+சீக்கிரம் மவுஸ் இடது 30 பிக்சல்கள் நகர்த்து,move
+"right click at 200,600",click_right
+image ah rendu thadavai click pannu,double_click
+பாயிண்டர் இடது 10 நகர்த்து,move
+link la right click pannu,click_right
+"move mouse up 50 pixels, please",move
+66% வலதுபக்கம் ஸ்க்ரோல் பண்ணு,scroll_right
+adha button la click pannu,click_left
+click the checkbox,click_left
+சீக்கிரம் மவுஸ் வலது 30 பிக்சல்கள் நகர்த்து,move
+tap the radio,click_left
+please tap the folder,click_left
+pointer keela 200 pova,move
+please pointer idathu 10 pova,move
+open slack,open_app
+"move mouse left 200 pixels, please",move
+cursor keela 150 px pannu ippove,move
+control v ah press pannu,press_key
+scroll to 10 percent,scroll_up
+இப்போ பாயிண்டர் இடது 75 நகர்த்து,move
+சீக்கிரம் கர்சர் இடது 15 பிக்சல் நகர்த்து,move
+அடுத்த தாவல்,next_tab
+move mouse left very fast,move
+quit vlc,close_app
+chrome ah close pannu,close_app
+launch word,open_app
+மவுஸ் கீழே 400 பிக்சல்கள் நகர்த்து,move
+படம் ஐ தாவல் மீது இழுத்து விடு,drag_and_drop
+can you change window,switch_window
+icon la right click pannu,click_right
+open Desktop folder,open_file
+close cmd,close_app
+பாயிண்டர் கீழே 25 நகர்த்து,move
+mouse keela 25 pixels move pannu,move
+write address line one quickly,type_text
+tab ah file mela drag drop pannu,drag_and_drop
+input thank you quickly,type_text
+scroll left 90 percent,scroll_left
+hit ctrl z,press_key
+can you type address line one,type_text
+move file song.mp3 to Downloads,drag_and_drop
+open new tab and go to google.com,open_url
+go to openai.com,open_url
+press the link,click_left
+"enter address line one, please",type_text
+find video.mp4,find
+quit spotify,close_app
+begin drag on the folder,drag_start
+can you left click on the menu,click_left
+mouse mela 40 pixels move pannu please,move
+please left click on the menu,click_left
+பட்டன் ஐ இழுத்ததை நிறுத்து,drag_end
+back po,go_back
+மவுஸை மத்திய கொண்டு போ,move
+stackoverflow.com open pannu,open_url
+open by double clicking the radio,double_click
+drag textbox to button,drag_and_drop
+paint ah open pannu,open_app
+scroll right 75 percent,scroll_right
+drag folder to textbox,drag_and_drop
+இப்போ பாயிண்டர் கீழே 20 நகர்த்து,move
+cursor valathu 10 px pannu ippove,move
+drag folder to link,drag_and_drop
+"800,100 இல் கிளிக் பண்ணு",click_left
+release drag on the file,drag_end
+பாயிண்டர் கீழே 200 நகர்த்து,move
+க்ரோம் மூடு,close_app
+move mouse down 30 pixels quickly,move
+"right click at 800,200",click_right
+நோட்பேட் திற,open_app
+cursor idathu 25 px pannu seekiram,move
+இப்போ மவுஸ் வலது 200 பிக்சல்கள் நகர்த்து,move
+drag checkbox to tab,drag_and_drop
+mute,mute
+கர்சர் கீழே 300 பிக்சல் நகர்த்து,move
+image mela context menu pannu,click_right
+உரைப்பெட்டி மேல் வலது கிளிக்,click_right
+type hello world,type_text
+nudge cursor down by 100 now,move
+சீக்கிரம் மவுஸ் மேலே 400 பிக்சல்கள் நகர்த்து,move
+"double click at 100,600",double_click
+nudge cursor up by 75,move
+menu la double click pannu,double_click
+"right click at 300,100",click_right
+"right click at 100,100",click_right
+open context menu on the radio,click_right
+scroll 50% of page,scroll_up
+மீளமை,undo
+கோப்பு ஐ அழுத்து,click_left
+drag the menu and drop on the link,drag_and_drop
+slide pointer left 10px,move
+சீக்கிரம் மவுஸ் வலது 25 பிக்சல்கள் நகர்த்து,move
+input my name is John now,type_text
+radio ah folder mela drag drop pannu,drag_and_drop
+button ah textbox mela drag drop pannu,drag_and_drop
+folder ah rendu thadavai click pannu,double_click
+சீக்கிரம் கர்சர் கீழே 5 பிக்சல் நகர்த்து,move
+enter key ah press pannu,press_key
+இப்போ மவுஸ் கீழே 50 பிக்சல்கள் நகர்த்து,move
+press ctrl z,press_key
+இப்போ மவுஸ் வலது 30 பிக்சல்கள் நகர்த்து,move
+copy text,copy
+please slide pointer up 5px,move
+firefox ah open pannu,open_app
+right click the radio,click_right
+google health tips,search_web
+scroll mela,scroll_up
+open budget.xlsx from Projects,open_file
+link ah checkbox mela drag drop pannu,drag_and_drop
+இப்போ கர்சர் கீழே 150 பிக்சல் நகர்த்து,move
+mouse idathu 100 pixels move pannu please,move
+scroll up 3 lines,scroll_up
+slide pointer left 40px quickly,move
+en email test@example.com ezhuthu,type_text
+please mouse idathu 100 pixels move pannu,move
+பாயிண்டர் கீழே 75 நகர்த்து,move
+please tap the textbox,click_left
+refresh pannu,refresh
+mouse mela 150 pixels move pannu seekiram,move
+முகவரி வரி ஒன்று டைப் பண்ணு,type_text
+மெனு ஐ படம் மீது இழுத்து விடு,drag_and_drop
+இணைப்பு ஐ படம் மீது இழுத்து விடு,drag_and_drop
+open report.docx from Videos,open_file
+send ctrl z,press_key
+scroll down 50 percent,scroll_down
+மவுஸ் இடது வேகமாக நகர்த்து,move
+இப்போ கர்சர் கீழே 200 பிக்சல் நகர்த்து,move
+enter hello world,type_text
+ஸ்லாக் மூடு,close_app
+close firefox,close_app
+open video.mp4 from Desktop,open_file
+terminal ah close pannu,close_app
+move file budget.xlsx to Pictures,drag_and_drop
+cursor mela 400 px pannu ippove,move
+close visual studio,close_app
+exit vlc,close_app
+move mouse up 500 pixels now,move
+"move mouse up 250 pixels, please",move
+"move mouse to 1200,800",move
+"double click at 200,600",double_click
+சீக்கிரம் மவுஸ் வலது 500 பிக்சல்கள் நகர்த்து,move
+radio ah textbox mela drag drop pannu,drag_and_drop
+scroll down 10 lines,scroll_down
+move mouse down 20 pixels,move
+drag the file and drop on the tab,drag_and_drop
+இப்போ மவுஸ் வலது 75 பிக்சல்கள் நகர்த்து,move
+icon la drag stop pannu,drag_end
+ஜூம் திற,open_app
+mouse idathu 75 pixels move pannu,move
+"right click at 1000,300",click_right
+25% வலதுபக்கம் ஸ்க்ரோல் பண்ணு,scroll_right
+அடுத்த பாடல்,next_track
+10% வலதுபக்கம் ஸ்க்ரோல் பண்ணு,scroll_right
+link ah press pannu,click_left
+கோப்புறை மேல் வலது கிளிக்,click_right
+"right click at 500,300",click_right
+மவுஸ் இடது கொஞ்சம் நகர்த்து,move
+"type hello world, please",type_text
+volume a ethu,volume_up
+search IPL score in chrome,search_web
+slide pointer down 50px,move
+please input email is test@example.com,type_text
+menu mela context menu pannu,click_right
+slide pointer down 300px quickly,move
+github.com open pannu,open_url
+கோப்பு ஐ இழுத்ததை நிறுத்து,drag_end
+"close window, please",close_app
+please maximize window,maximize_window
+pointer idathu 100 pova,move
+slide pointer up 40px quickly,move
+hit escape,press_key
+can you move mouse left 15 pixels,move
+மவுஸ் இடது சிறிது நகர்த்து,move
+quit edge,close_app
+control v ah hit pannu,press_key
+create new folder in Downloads,new_file
+drag tab to button,drag_and_drop
+input email is test@example.com,type_text
+press the tab now,click_left
+input email is test@example.com quickly,type_text
+launch powerpoint,open_app
+icon ah radio mela drag drop pannu,drag_and_drop
+google machine learning basics,search_web
+slide pointer left 400px quickly,move
+excel ah close pannu,close_app
+quit excel,close_app
+slide pointer down 100px now,move
+drag link to folder,drag_and_drop
+"left click on the textbox, please",click_left
+cursor mela 20 px pannu seekiram,move
+press the image,click_left
+"100,300 la click pannu",click_left
+powershell ah close pannu,close_app
+please slide pointer right 150px,move
+please input address line one,type_text
+cursor idathu 150 px pannu ippove,move
+66% இடதுபக்கம் ஸ்க்ரோல் பண்ணு,scroll_left
+drag the image and drop on the menu,drag_and_drop
+visit wikipedia.org,open_url
+slide pointer right 30px now,move
+cursor keela 200 px pannu ippove,move
+scroll up 90 percent,scroll_up
+kalai vanakkam ezhuthu,type_text
+find text hello,find
+என் மின்னஞ்சல் test@example.com டைப் பண்ணு,type_text
+open slides.pptx from Projects,open_file
+nudge cursor down by 75,move
+can you nudge cursor up by 75,move
+tap page up,press_key
+nudge cursor down by 30 now,move
+please slide pointer up 500px,move
+"right click at 1000,100",click_right
+move mouse right 10 pixels,move
+menu la right click pannu,click_right
+please cursor mela 15 px pannu,move
+visit youtube.com,open_url
+வி.எல்.சி மூடு,close_app
+scroll to top,scroll_to_top
+press the button quickly,click_left
+"double click at 1200,100",double_click
+சூம் ரிசெட்,zoom_reset
+drag tab to radio,drag_and_drop
+start dragging the file,drag_start
+"slide pointer left 30px, please",move
+save file notes.txt,save_file
+can you left click on the icon,click_left
+mouse keela romba fast ah move pannu,move
+slide pointer down 200px,move
+மவுஸ் மேலே 20 பிக்சல்கள் நகர்த்து தயவு செய்து,move
+"right click at 1000,200",click_right
+mouse mela 500 pixels move pannu seekiram,move
+please minimize window,minimize_window
+please cursor valathu 100 px pannu,move
+"right click at 400,600",click_right
+open context menu on the button,click_right
+scroll up 1 lines,scroll_up
+மவுஸ் இடது 100 பிக்சல்கள் நகர்த்து தயவு செய்து,move
+can you enter address line one,type_text
+place cursor at 1000 200,move
+கூகிளில் செய்திகள் தேடு,search_web
+சீக்கிரம் பாயிண்டர் வலது 20 நகர்த்து,move
+launch cmd,open_app
+இப்போ மவுஸ் இடது 75 பிக்சல்கள் நகர்த்து,move
+சீக்கிரம் பாயிண்டர் இடது 15 நகர்த்து,move
+start word,open_app
+"move mouse to the bottom left, please",move
+டெர்மினல் திற,open_app
+"800,800 இல் கிளிக் பண்ணு",click_left
+drag the folder and drop on the file,drag_and_drop
+இப்போ கர்சர் கீழே 25 பிக்சல் நகர்த்து,move
+powerpoint ah open pannu,open_app
+படம் ஐ இணைப்பு மீது இழுத்து விடு,drag_and_drop
+open report.docx from Desktop,open_file
+open notes.txt from Videos,open_file
+ctrl f ஐ அழுத்து,press_key
+google la tamil songs search pannu,search_web
+"double click at 100,300",double_click
+"1200,600 இல் கிளிக் பண்ணு",click_left
+தாவல் மேல் வலது கிளிக்,click_right
+மெனு ஐ இழுத்து தொடங்கு,drag_start
+"move mouse right 250 pixels, please",move
+scroll 100% of page,scroll_down
+can you close window,close_app
+tap ctrl shift n,press_key
+scroll left 25 percent,scroll_left
+can you left click on the folder,click_left
+double click the image,double_click
+open visual studio,open_app
+can you nudge cursor left by 250,move
+move cursor to top left corner now,move
+open firefox,open_app
+icon ah rendu thadavai click pannu,double_click
+scroll right 100 percent,scroll_right
+please move mouse down 75 pixels,move
+சீக்கிரம் பாயிண்டர் வலது 5 நகர்த்து,move
+please move mouse right 150 pixels,move
+கோப்புறை ஐ படம் மீது இழுத்து விடு,drag_and_drop
+"input my name is John, please",type_text
+begin drag on the checkbox,drag_start
+mouse valathu 10 pixels move pannu please,move
+scroll up 2 pages,scroll_up
+கூகிளில் கிரிக்கெட் புள்ளிகள் தேடு,search_web
+"click at 200,300",click_left
+please pointer idathu 150 pova,move
+can you slide pointer right 25px,move
+close chrome,close_app
+can you click the textbox,click_left
+quit firefox,close_app
+previous tab,previous_tab
+மெனு ஐ கோப்புறை மீது இழுத்து விடு,drag_and_drop
+scroll down 2 lines,scroll_down
+notepad ah open pannu,open_app
+pointer mela 50 pova,move
+refresh,refresh
+slide pointer down 50px quickly,move
+outlook ah open pannu,open_app
+send ctrl o,press_key
+cursor valathu 75 px pannu ippove,move
+"200,200 la click pannu",click_left
+"tap the checkbox, please",click_left
+"move mouse to 200,100",move
+icon ah button mela drag drop pannu,drag_and_drop
+mouse mela romba fast ah move pannu,move
+move mouse down slightly,move
+start dragging the folder,drag_start
+please pointer mela 5 pova,move
+enter my name is John now,type_text
+"switch window, please",switch_window
+திரையை பதிவு செய்,record_screen
+reddit.com open pannu,open_url
+please move mouse left 400 pixels,move
+find budget.xlsx,find
+சீக்கிரம் மவுஸ் இடது 75 பிக்சல்கள் நகர்த்து,move
+இப்போ பாயிண்டர் வலது 5 நகர்த்து,move
+checkbox ah button mela drag drop pannu,drag_and_drop
+notepad ah close pannu,close_app
+cursor idathu 40 px pannu please,move
+drag the checkbox and drop on the radio,drag_and_drop
+send ctrl v,press_key
+"tap the icon, please",click_left
+exit spotify,close_app
+இப்போ பாயிண்டர் இடது 15 நகர்த்து,move
+33% இடதுபக்கம் ஸ்க்ரோல் பண்ணு,scroll_left
+please mouse keela 150 pixels move pannu,move
+தாவல் ஐ செக்பாக்ஸ் மீது இழுத்து விடு,drag_and_drop
+cursor mela 5 px pannu,move
+zoom ah close pannu,close_app
+இப்போ கர்சர் மேலே 100 பிக்சல் நகர்த்து,move
+"click at 400,100",click_left
+"right click at 100,800",click_right
+file ah textbox mela drag drop pannu,drag_and_drop
+"right click at 100,200",click_right
+tap the menu,click_left
+open context menu on the tab,click_right
+new tab,new_tab
+google la pasanga cartoon search pannu,search_web
+cursor mela 100 px pannu,move
+search Tamil songs in chrome,search_web
+go to position 400 200,move
+cursor keela 15 px pannu ippove,move
+"right click at 300,300",click_right
+இப்போ பாயிண்டர் இடது 10 நகர்த்து,move
+cursor mela 250 px pannu,move
+can you write good morning,type_text
+cursor idathu 50 px pannu seekiram,move
+slide pointer right 40px,move
+அவுட்லுக் மூடு,close_app
+பாயிண்டர் மேலே 25 நகர்த்து தயவு செய்து,move
+launch excel,open_app
+spotify ah close pannu,close_app
+கன்ட்ரோல் Z ஐ அழுத்து,press_key
+"nudge cursor right by 40, please",move
+please left click on the image,click_left
+click the folder,click_left
+pause,pause_media
+pointer keela 25 pova please,move
+ரேடியோ ஐ தாவல் மீது இழுத்து விடு,drag_and_drop
+33% வலதுபக்கம் ஸ்க்ரோல் பண்ணு,scroll_right
+stop dragging the textbox,drag_end
+search github.com for docs,search_web
+டெர்மினல் மூடு,close_app
+can you slide pointer left 30px,move
+slide pointer right 500px now,move
+ம்யூட் செய்,mute
+பட்டன் ஐ இரண்டு முறை கிளிக் செய்,double_click
+"click at 400,300",click_left
+சீக்கிரம் கர்சர் மேலே 400 பிக்சல் நகர்த்து,move
+save file song.mp3,save_file
+cursor keela 75 px pannu,move
+can you nudge cursor left by 20,move
+begin drag on the menu,drag_start
+enter address line one,type_text
+type good morning,type_text
+pointer idathu 100 pova please,move
+தாவல் ஐ இரண்டு முறை கிளிக் செய்,double_click
+drag icon to file,drag_and_drop
+"enter thank you, please",type_text
+pc shutdown pannu,shutdown
+please nudge cursor left by 10,move
+drag the radio and drop on the icon,drag_and_drop
+please nudge cursor right by 75,move
+exit calculator,close_app
+icon mela context menu pannu,click_right
+exit firefox,close_app
+close vscode,close_app
+ஒளிர்வை குறை,brightness_down
+release drag on the checkbox,drag_end
+open song.mp3 from Pictures,open_file
+mouse valathu 25 pixels move pannu ippove,move
+pointer keela 20 pova ippove,move
+"left click on the checkbox, please",click_left
+ஐகான் ஐ இரண்டு முறை கிளிக் செய்,double_click
+send ctrl shift n,press_key
+close spotify,close_app
+checkbox la drag stop pannu,drag_end
+சந்திப்பு மாலை 5 மணிக்கு எழுதவும்,type_text
+"right click at 500,100",click_right
+tab ah image mela drag drop pannu,drag_and_drop
+open slides.pptx from Music,open_file
+scroll to 75 percent,scroll_down
+இப்போ கர்சர் கீழே 75 பிக்சல் நகர்த்து,move
+pointer idathu 15 pova ippove,move
+can you move mouse right 400 pixels,move
+cursor keela 20 px pannu ippove,move
+please nudge cursor left by 300,move
+please move mouse left 5 pixels,move
+drag radio to image,drag_and_drop
+ctrl v press pannu,press_key
+click the icon quickly,click_left
+place cursor at 1000 600,move
+volume down,volume_down
+begin drag on the button,drag_start
+can you press the radio,click_left
+படம் ஐ இழுத்ததை நிறுத்து,drag_end
+can you nudge cursor left by 150,move
+please slide pointer left 100px,move
+cut selection,cut
+quit outlook,close_app
+என்டர் ஐ அழுத்து,press_key
+open song.mp3 from Desktop,open_file
+பயர்பாக்ஸ் மூடு,close_app
+settings ah open pannu,open_app
+"double click at 800,800",double_click
+பதிவை நிறுத்து,stop_recording
+backspace key ah hit pannu,press_key
+can you nudge cursor down by 30,move
+mouse idathu 250 pixels move pannu ippove,move
+open Downloads folder,open_file
+mouse keela 5 pixels move pannu ippove,move
+open image.png from Projects,open_file
+can you slide pointer up 25px,move
+go back,go_back
+செக்பாக்ஸ் ஐ இரண்டு முறை கிளிக் செய்,double_click
+minimize window,minimize_window
+shutdown,shutdown
+quit visual studio,close_app
+can you slide pointer right 50px,move
+மவுஸ் கீழே 25 பிக்சல்கள் நகர்த்து,move
+scroll right 20 percent,scroll_right
+drag icon to radio,drag_and_drop
+மெனு மேல் வலது கிளிக்,click_right
+slide pointer up 250px quickly,move
+எஸ்கேப் ஐ அழுத்து,press_key
+open report.docx from Downloads,open_file
+please left click on the tab,click_left
+கீழ் இடது பக்கம் நகர்த்து,move
+openai.com திற,open_url
+powerpoint ah close pannu,close_app
+please pointer mela 40 pova,move
+can you move mouse to the top left,move
+scroll up 10 percent,scroll_up
+button mela context menu pannu,click_right
+இப்போ பாயிண்டர் கீழே 40 நகர்த்து,move
+மெனு ஐ தாவல் மீது இழுத்து விடு,drag_and_drop
+menu ah radio mela drag drop pannu,drag_and_drop
+zoom out,zoom_out
+cursor keela 5 px pannu seekiram,move
+send ctrl s,press_key
+press ctrl c,press_key
+open by double clicking the folder,double_click
+sleep mode pottu vidu,sleep
+move file notes.txt to Desktop,drag_and_drop
+drag the image and drop on the link,drag_and_drop
+please mouse mela 400 pixels move pannu,move
+button ah file mela drag drop pannu,drag_and_drop
+textbox ah drag start pannu,drag_start
+press ctrl y now,press_key
+place cursor at 1000 300,move
+switch window now,switch_window
+செக்பாக்ஸ் ஐ ஐகான் மீது இழுத்து விடு,drag_and_drop
+launch chrome,open_app
+checkbox ah rendu thadavai click pannu,double_click
+move mouse up 200 pixels quickly,move
+please pointer valathu 40 pova,move
+news.ycombinator.com திற,open_url
+படம் ஐ ரேடியோ மீது இழுத்து விடு,drag_and_drop
+விசுவல் ஸ்டுடியோ மூடு,close_app
+scroll up 50 percent,scroll_up
+create new folder in Videos,new_file
+please cursor mela 75 px pannu,move
+hit ctrl x,press_key
+cursor valathu 400 px pannu seekiram,move
+"right click at 300,800",click_right
+hit page down,press_key
+exit powershell,close_app
+right click the link,click_right
+chrome la weather in chennai thedu,search_web
+launch outlook,open_app
+quit chrome,close_app
+press the tab,click_left
+slide pointer down 5px quickly,move
+move mouse left 300 pixels quickly,move
+paste pannu,paste
+cut pannu,cut
+search for pizza near me,search_web
+slide pointer down 400px now,move
+please mouse keela 250 pixels move pannu,move
+please click the textbox,click_left
+பாயிண்டர் மேலே 250 நகர்த்து தயவு செய்து,move
+alt tab ஐ அழுத்து,press_key
+"right click at 1200,800",click_right
+open image.png from Videos,open_file
+டெலீட் ஐ அழுத்து,press_key
+open song.mp3 from Documents,open_file
+begin drag on the textbox,drag_start
+drag folder to image,drag_and_drop
+send home,press_key
+please cursor keela 30 px pannu,move
+textbox ah radio mela drag drop pannu,drag_and_drop
+drag the radio and drop on the file,drag_and_drop
+please input good morning,type_text
+"tap the menu, please",click_left
+மவுஸ் வலது 75 பிக்சல்கள் நகர்த்து,move
+கன்ட்ரோல் O ஐ அழுத்து,press_key
+can you move mouse down 300 pixels,move
+please nudge cursor down by 250,move
+checkbox mela context menu pannu,click_right
+create new file image.png,new_file
+"move mouse up 100 pixels, please",move
+mouse idathu 50 pixels move pannu please,move
+"click at 200,100",click_left
+slide pointer down 15px quickly,move
+left click on the radio,click_left
+drag radio to button,drag_and_drop
+type email is test@example.com,type_text
+start dragging the link,drag_start
+டாப் ஐ அழுத்து,press_key
+"nudge cursor up by 300, please",move
+சீக்கிரம் கர்சர் இடது 500 பிக்சல் நகர்த்து,move
+please pointer idathu 250 pova,move
+drag menu to link,drag_and_drop
+pointer keela 200 pova seekiram,move
+send page up,press_key
+switch window quickly,switch_window
+place pointer at top left now,move
+type address line one,type_text
+move mouse right 400 pixels now,move
+increase brightness,brightness_up
+செக்பாக்ஸ் ஐ இழுத்ததை நிறுத்து,drag_end
+right click the checkbox,click_right
+move mouse right 150 pixels,move
+nudge cursor right by 20 quickly,move
+move mouse left fast,move
+click the checkbox now,click_left
+nudge cursor left by 40,move
+"double click at 500,600",double_click
+launch explorer,open_app
+ஐகான் ஐ இழுத்ததை நிறுத்து,drag_end
+scroll down 25 percent,scroll_down
+radio ah rendu thadavai click pannu,double_click
+google Tamil songs,search_web
+please move mouse to the center,move
+drag link to icon,drag_and_drop
+"click at 1000,300",click_left
+enter my name is John,type_text
+தாவல் ஐ கோப்பு மீது இழுத்து விடு,drag_and_drop
+begin drag on the icon,drag_start
+icon mela left click pannu,click_left
+please pointer mela 500 pova,move
+"double click at 1200,800",double_click
+படம் ஐ அழுத்து,click_left
+please move mouse left 150 pixels,move
+வெளியேறு,logout
+மெனு ஐ அழுத்து,click_left
+pointer keela 30 pova ippove,move
+scroll down 3 lines,scroll_down
+open powerpoint,open_app
+please cursor keela 50 px pannu,move
+pointer keela 200 pova ippove,move
+mouse keela 250 pixels move pannu please,move
+can you left click on the radio,click_left
+please nudge cursor down by 400,move
+open zoom,open_app
+ctrl c ஐ அழுத்து,press_key
+drag tab to checkbox,drag_and_drop
+drag image to folder,drag_and_drop
+quit cmd,close_app
+drag the image and drop on the button,drag_and_drop
+ctrl w ஐ அழுத்து,press_key
+create new file slides.pptx,new_file
+begin drag on the tab,drag_start
+go to end of page,scroll_to_bottom
+close settings,close_app
+open Projects folder,open_file
+"move mouse left 30 pixels, please",move
+சீக்கிரம் கர்சர் இடது 20 பிக்சல் நகர்த்து,move
+volume a kura,volume_down
+scroll down 20 percent,scroll_down
+move mouse down 250 pixels,move
+please pointer mela 300 pova,move
+file ah image mela drag drop pannu,drag_and_drop
+கணக்குப்பொறி மூடு,close_app
+visit reddit.com,open_url
+please cursor idathu 5 px pannu,move
+cmd ah close pannu,close_app
+"right click at 200,800",click_right
+slide pointer right 10px now,move
+ஒட்டு,paste
+open slides.pptx from Videos,open_file
+start dragging the button,drag_start
+start vlc,open_app
+"right click at 800,300",click_right
+please move mouse up 20 pixels,move
+open excel,open_app
+move mouse right 250 pixels quickly,move
+please nudge cursor up by 15,move
+drag the tab and drop on the icon,drag_and_drop
+mouse idathu fast ah move pannu,move
+vandhuten type pannu,type_text
+"double click at 400,600",double_click
+please tap the image,click_left
+கோப்பை சேமி,save_file
+கர்சர் இடது 10 பிக்சல் நகர்த்து தயவு செய்து,move
+pc restart pannu,restart
+please move mouse down 300 pixels,move
+"type thank you, please",type_text
+nudge cursor up by 75 now,move
+firefox ah close pannu,close_app
+scroll down 1 lines,scroll_down
+பாயிண்டர் கீழே 400 நகர்த்து தயவு செய்து,move
+can you press the link,click_left
+change window quickly,switch_window
+படம் ஐ இழுத்து தொடங்கு,drag_start
+"double click at 500,200",double_click
+drag icon to checkbox,drag_and_drop
+mouse idathu 15 pixels move pannu ippove,move
+please change window,switch_window
+கர்சர் கீழே 100 பிக்சல் நகர்த்து தயவு செய்து,move
+move mouse up 20 pixels now,move
+open image.png from Downloads,open_file
+"slide pointer left 5px, please",move
+mouse mela 200 pixels move pannu please,move
+visit stackoverflow.com,open_url
+can you nudge cursor up by 25,move
+move file song.mp3 to Pictures,drag_and_drop
+விண்டோவை சிறிதாக்கு,minimize_window
+press ctrl x,press_key
+left click on the file quickly,click_left
+press ctrl s,press_key
+கன்ட்ரோல் வி ஐ அழுத்து,press_key
+space key ah hit pannu,press_key
+news.ycombinator.com open pannu,open_url
+மவுஸ் மேலே 40 பிக்சல்கள் நகர்த்து தயவு செய்து,move
+close window now,close_app
+copy pannu,copy
+பவர்ஷெல் திற,open_app
+press ctrl c now,press_key
+ஐகான் ஐ உரைப்பெட்டி மீது இழுத்து விடு,drag_and_drop
+icon ah drag start pannu,drag_start
+hit enter,press_key
+slide pointer down 10px now,move
+cursor keela 300 px pannu,move
+please nudge cursor down by 10,move
+open image.png from Documents,open_file
+please slide pointer up 15px,move
+input address line one,type_text
+பட்டன் ஐ உரைப்பெட்டி மீது இழுத்து விடு,drag_and_drop
+move mouse down 5 pixels quickly,move
+scroll to 100 percent,scroll_down
+மவுஸ் வலது 10 பிக்சல்கள் நகர்த்து தயவு செய்து,move
+please press the folder,click_left
+பாயிண்டர் மேலே 300 நகர்த்து தயவு செய்து,move
+move mouse up 30 pixels now,move
+drag the icon and drop on the radio,drag_and_drop
+mouse mela slow ah move pannu,move
+"double click at 1000,300",double_click
+cursor mela 300 px pannu ippove,move
+mouse valathu 75 pixels move pannu please,move
+create new folder in Documents,new_file
+mouse valathu 250 pixels move pannu,move
+start excel,open_app
+left click on the textbox,click_left
+open new tab and go to openai.com,open_url
+quit slack,close_app
+scroll up 100 percent,scroll_up
+win d ah hit pannu,press_key
+ctrl s ஐ அழுத்து,press_key
+இப்போ பாயிண்டர் கீழே 75 நகர்த்து,move
+"slide pointer left 500px, please",move
+"100,300 இல் கிளிக் பண்ணு",click_left
+மவுஸ் இடது 75 பிக்சல்கள் நகர்த்து தயவு செய்து,move
+please nudge cursor up by 5,move
+can you slide pointer up 100px,move
+go to reddit.com,open_url
+உரைப்பெட்டி ஐ தாவல் மீது இழுத்து விடு,drag_and_drop
+mouse mela 5 pixels move pannu seekiram,move
+open by double clicking the icon,double_click
+இப்போ கர்சர் கீழே 250 பிக்சல் நகர்த்து,move
+இணைப்பு ஐ ஐகான் மீது இழுத்து விடு,drag_and_drop
+type thank you now,type_text
+please nudge cursor up by 25,move
+press ctrl t,press_key
+"left click on the tab, please",click_left
+button ah tab mela drag drop pannu,drag_and_drop
+restore window,restore_window
+mouse mela 15 pixels move pannu seekiram,move
+slide pointer down 100px quickly,move
+go to news.ycombinator.com,open_url
+left click on the icon,click_left
+drag menu to folder,drag_and_drop
+பட்டன் ஐ ஐகான் மீது இழுத்து விடு,drag_and_drop
+"300,800 la click pannu",click_left
+textbox ah menu mela drag drop pannu,drag_and_drop
+start cmd,open_app
+"right click at 200,100",click_right
+mouse valathu 300 pixels move pannu,move
+create new folder in Pictures,new_file
+பாயிண்டர் வலது 10 நகர்த்து தயவு செய்து,move
+ஹலோ வேர்ல்ட் டைப் பண்ணு,type_text
+75% இடதுபக்கம் ஸ்க்ரோல் பண்ணு,scroll_left
+"move mouse down 40 pixels, please",move
+release drag on the image,drag_end
+please slide pointer down 100px,move
+can you click the link,click_left
+"right click at 1200,200",click_right
+open new tab,new_tab
+adha checkbox la click pannu,click_left
+இணைப்பு ஐ இழுத்ததை நிறுத்து,drag_end
+quit powershell,close_app
+open outlook,open_app
+please mouse idathu 30 pixels move pannu,move
+exit word,close_app
+maximize window,maximize_window
+type thank you quickly,type_text
+scroll down 33 percent,scroll_down
+pointer idathu 30 pova seekiram,move
+search wikipedia.org for docs,search_web
+slide pointer up 200px quickly,move
+open reddit.com,open_url
+search news in chrome,search_web
+press ctrl w now,press_key
+tap the checkbox,click_left
+can you type thank you,type_text
+open report.docx from Pictures,open_file
+drag the file and drop on the image,drag_and_drop
+கர்சர் மேலே 20 பிக்சல் நகர்த்து தயவு செய்து,move
+கீழே ஸ்க்ரோல் பண்ணு,scroll_down
+send page down,press_key
+"nudge cursor down by 50, please",move
+can you click the file,click_left
+"right click at 500,600",click_right
+open word,open_app
+"move mouse up 400 pixels, please",move
+youtube.com open pannu,open_url
+50% இடதுபக்கம் ஸ்க்ரோல் பண்ணு,scroll_left
+please move mouse left 250 pixels,move
+save file report.docx,save_file
+escape key ah press pannu,press_key
+please restore window,restore_window
+enter meeting at 5 pm,type_text
+can you slide pointer left 5px,move
+can you slide pointer right 5px,move
+சந்திப்பு மாலை 5 மணிக்கு டைப் பண்ணு,type_text
+scroll to bottom,scroll_to_bottom
+checkbox ah image mela drag drop pannu,drag_and_drop
+textbox la double click pannu,double_click
+move cursor to top right corner quickly,move
+இப்போ மவுஸ் வலது 40 பிக்சல்கள் நகர்த்து,move
+press alt tab now,press_key
+கர்சர் கீழே 10 பிக்சல் நகர்த்து,move
+பெயிண்ட் மூடு,close_app
+nudge cursor right by 400 quickly,move
+image mela left click pannu,click_left
+மவுஸ் மேலே 25 பிக்சல்கள் நகர்த்து தயவு செய்து,move
+இடைநிறுத்து,pause_media
+drag the textbox and drop on the image,drag_and_drop
+munadi tab ku po,previous_tab
+button la drag stop pannu,drag_end
+இப்போ மவுஸ் மேலே 40 பிக்சல்கள் நகர்த்து,move
+nandri ezhuthu,type_text
+press ctrl shift n,press_key
+"click at 500,200",click_left
+mouse idathu 75 pixels move pannu please,move
+உரைப்பெட்டி ஐ இழுத்து தொடங்கு,drag_start
+move file slides.pptx to Desktop,drag_and_drop
+drag textbox to folder,drag_and_drop
+close notepad,close_app
+"300,200 la click pannu",click_left
+மெனு ஐ ரேடியோ மீது இழுத்து விடு,drag_and_drop
+இணைப்பு மேல் டபுள் கிளிக் பண்ணு,double_click
+slide pointer left 75px quickly,move
+open new tab and go to github.com,open_url
+write good morning,type_text
+"maximize window, please",maximize_window
+pointer valathu 40 pova please,move
+mouse keela 40 pixels move pannu ippove,move
+please nudge cursor left by 15,move
+"write email is test@example.com, please",type_text
+tap the link,click_left
+pause pannu,pause_media
+சூம் இன்,zoom_in
+please press the checkbox,click_left
+அவுட்லுக் திற,open_app
+தூக்கம்,sleep
+மவுஸ் வலது 25 பிக்சல்கள் நகர்த்து,move
