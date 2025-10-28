@@ -1,104 +1,63 @@
-# executor.py
+#!/usr/bin/env python3
+"""
+simulate_tamil_commands.py
+
+Simulate Tamil voice commands on macOS assistant without recording.
+Uses existing SentenceTransformer + classifier + action executor.
+"""
+
 import os
-import time
-import webbrowser
-import pyautogui
+import joblib
+import numpy as np
+from sentence_transformers import SentenceTransformer
+from voice_intent_mac_fixed import execute_action, CONF_THRESHOLD, embedder, clf, le, safe_print
 
-pyautogui.FAILSAFE = False  # optional; move mouse to corner to abort if True
-SCREEN_W, SCREEN_H = pyautogui.size()
+# -------------------------
+# Tamil test commands
+# -------------------------
+tamil_test_commands = [
+    "குரோம் திற",                 # Open Chrome
+    "ஸ்பாட்டிபை திற",             # Open Spotify
+    "பாடல் பிளே செய்",           # Play music
+    "பாடல் நிறுத்து",              # Pause music
+    "அடுத்த பாடல்",              # Next track
+    "முந்தைய பாடல்",             # Previous track
+    "ஒலி அதிகரிக்க",             # Volume up
+    "ஒலி குறை",                  # Volume down
+    "மியூட் செய்",                # Toggle mute
+    "கோப்பை திற",                 # Open file
+    "ஸ்கிரீன் ஷாட் எடு",         # Screenshot
+    "நேட்டிவ் நோட்ட்ஸ் திற",        # Open Notes
+    "வலை தேடு குரூ",             # Web search
+    "மின்னஞ்சல் திற",             # Open Mail
+    "கேலண்டர் திற",              # Open Calendar
+    "விச் கீ அழுத்து command c",   # Press hotkey
+    "எடிட்டர் திற",               # Open TextEdit
+    "வலை தேடு google.com",       # Open URL
+    "வலை தேடு python",           # Search web
+    "டென்மின் திற",               # Open Terminal
+]
 
-def _scroll_amount_from_percent(percent: int) -> int:
-    # pyautogui.scroll: positive=up, negative=down. Units ≈ lines, not pixels.
-    # Heuristic: 100% ≈ 2000 units
-    return int((percent / 100.0) * 2000)
+# -------------------------
+# Simulate prediction + execution
+# -------------------------
+for tamil_text in tamil_test_commands:
+    safe_print(f"\n🗣️ Simulated Tamil input: {tamil_text}")
 
-def execute_action(intent: str, params: dict):
-    intent = intent or ""
-    print(f"→ Executing {intent} with {params}")
+    # Encode and predict intent
+    emb = embedder.encode([tamil_text], convert_to_numpy=True)
+    probs = clf.predict_proba(emb)[0]
+    pred_idx = int(np.argmax(probs))
+    intent_label = le.inverse_transform([pred_idx])[0]
+    confidence = float(probs[pred_idx])
+    
+    safe_print(f"→ Predicted Intent: {intent_label} | Confidence: {confidence:.2f}")
 
-    if intent == "move":
-        x, y = params.get("x"), params.get("y")
-        if x is not None and y is not None:
-            pyautogui.moveTo(x, y, duration=0.15)
-            return
-
-        direction = params.get("direction")
-        pixels = params.get("number", 0) or params.get("pixels", 0)
-        if not pixels:
-            pixels = 5  # default nudge
-
-        dx = dy = 0
-        if direction == "up": dy = -pixels
-        elif direction == "down": dy = pixels
-        elif direction == "left": dx = -pixels
-        elif direction == "right": dx = pixels
-
-        pyautogui.moveRel(dx, dy, duration=0.10)
-
-    elif intent == "click_left":
-        x, y = params.get("x"), params.get("y")
-        if x is not None and y is not None:
-            pyautogui.click(x, y)
-        else:
-            pyautogui.click()
-
-    elif intent == "double_click":
-        x, y = params.get("x"), params.get("y")
-        if x is not None and y is not None:
-            pyautogui.doubleClick(x, y)
-        else:
-            pyautogui.doubleClick()
-
-    elif intent == "scroll_up":
-        amt = _scroll_amount_from_percent(params.get("percent", 0)) or 500
-        pyautogui.scroll(+amt)
-
-    elif intent == "scroll_down":
-        amt = _scroll_amount_from_percent(params.get("percent", 0)) or 500
-        pyautogui.scroll(-amt)
-
-    elif intent == "press_key":
-        keys = params.get("keys", [])
-        # macOS mapping: treat 'ctrl' from language as 'command' if you want
-        # For now: press exactly what we parsed.
-        if len(keys) >= 2:
-            pyautogui.hotkey(*keys)
-        elif len(keys) == 1:
-            pyautogui.press(keys[0])
-
-    elif intent == "type_text":
-        text = params.get("text", "")
-        if text:
-            pyautogui.write(text, interval=0.02)
-
-    elif intent == "open_file":
-        file = params.get("file")
-        path = params.get("path", "")
-        if file:
-            target = os.path.expanduser(os.path.join("~", path, file)) if path else file
-            os.system(f'open "{target}"')
-
-    elif intent == "search_web":
-        q = params.get("query", "").strip()
-        if q:
-            webbrowser.open(f"https://www.google.com/search?q={q}")
-
-    elif intent == "take_screenshot":
-        ts = int(time.time())
-        fname = f"screenshot_{ts}.png"
-        pyautogui.screenshot(fname)
-        print(f"Saved {fname}")
-
-    elif intent == "drag_and_drop":
-        if "src" in params and "dst" in params:
-            sx, sy = params["src"]
-            dx, dy = params["dst"]
-            pyautogui.moveTo(sx, sy, duration=0.15)
-            pyautogui.mouseDown()
-            pyautogui.moveTo(dx, dy, duration=0.25)
-            pyautogui.mouseUp()
-        else:
-            print("Need coordinates: e.g., 'drag 100,200 to 800,600'")
-
+    # Execute action if confident
+    if confidence >= CONF_THRESHOLD:
+        execute_action(intent_label, tamil_text)
     else:
-        print(f"(no handler yet) {intent}")
+        safe_print("⚠️ Low confidence — trying fallback")
+        execute_action("fallback", tamil_text)
+
+    safe_print("-" * 50)

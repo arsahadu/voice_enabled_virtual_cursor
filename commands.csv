@@ -722,7 +722,7 @@ cursor mela 500 px pannu,move
 press ctrl z now,press_key
 மவுஸ் வலது சிறிது நகர்த்து,move
 chrome la super hit songs thedu,search_web
-can you move mouse left 5 pixels,move
+can you move mouse left 5 pixels,move-
 image ah tab mela drag drop pannu,drag_and_drop
 input my name is John,type_text
 டீம்ஸ் மூடு,close_app

@@ -1,131 +1,120 @@
-# mac_voice_assistant.py
 import os
-import time
-import joblib
+import pyautogui
+import sounddevice as sd
 import numpy as np
 import whisper
-import sounddevice as sd
-import tempfile
-import wavio
-import pyautogui
-import pyperclip
-import webbrowser
-from sentence_transformers import SentenceTransformer
-from sklearn.linear_model import LogisticRegression
+from transformers import pipeline
+import datetime
 
-pyautogui.FAILSAFE = False  # move mouse to corner to abort
-
-# -------------------------
-# Config
-# -------------------------
-MODEL_NAME = "paraphrase-multilingual-MiniLM-L12-v2"
-CLASSIFIER_PATH = "intent_clf.joblib"
-LABEL_ENCODER_PATH = "label_encoder.joblib"
-WHISPER_MODEL = "small"   # tiny, base, small, medium, large
-
-# -------------------------
-# Load models
-# -------------------------
+# -------------------------------
+# Load Whisper + Intent Model
+# -------------------------------
 print("🔄 Loading models...")
-embedder = SentenceTransformer(MODEL_NAME)
-clf: LogisticRegression = joblib.load(CLASSIFIER_PATH)
-le = joblib.load(LABEL_ENCODER_PATH)
-whisper_model = whisper.load_model(WHISPER_MODEL)
-print("✅ Models loaded.")
+whisper_model = whisper.load_model("base")
 
-# -------------------------
-# Helper: Predict intent
-# -------------------------
-def predict_intent(command: str):
-    emb = embedder.encode([command], convert_to_numpy=True)
-    probs = clf.predict_proba(emb)[0]
-    pred_idx = np.argmax(probs)
-    pred_label = le.inverse_transform([pred_idx])[0]
-    confidence = probs[pred_idx]
-    return pred_label, confidence
+# Load the same intent classifier for both EN + TA
+en_classifier = pipeline(
+    "text-classification",
+    model="intent_model_distilbert_tamil",
+    tokenizer="intent_model_distilbert_tamil"
+)
+ta_classifier = pipeline(
+    "text-classification",
+    model="intent_model_distilbert_tamil",
+    tokenizer="intent_model_distilbert_tamil"
+)
 
-# -------------------------
-# Record + Transcribe
-# -------------------------
-def record_and_transcribe(lang="en"):
-    duration = 5
-    samplerate = 16000
-    channels = 1
+print("✅ Models loaded.\n")
 
+# -------------------------------
+# Intent Handlers (macOS ready)
+# -------------------------------
+def take_screenshot():
+    ts = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
+    filename = f"screenshot_{ts}.png"
+    screenshot = pyautogui.screenshot()
+    screenshot.save(filename)
+    print(f"📸 Screenshot saved as {filename}")
+
+def open_app(app_name="Google Chrome"):
+    os.system(f"open -a '{app_name}'")
+    print(f"🚀 Opened {app_name}")
+
+def move_mouse():
+    pyautogui.moveTo(500, 500, duration=1)
+    print("🖱️ Mouse moved to (500, 500)")
+
+def type_text(text="Hello from Virtual Mouse!"):
+    # Click somewhere to focus before typing
+    pyautogui.click(500, 500)
+    pyautogui.typewrite(text, interval=0.1)
+    print("⌨️ Typed text on screen")
+
+# -------------------------------
+# Intent Mapping
+# -------------------------------
+intent_handlers = {
+    "take_screenshot": take_screenshot,
+    "open_browser": lambda: open_app("Google Chrome"),
+    "move_mouse": move_mouse,
+    "type_text": lambda: type_text("Hello from Virtual Mouse!"),
+}
+
+label_to_intent = {
+    "LABEL_0": "take_screenshot",
+    "LABEL_1": "open_browser",
+    "LABEL_2": "move_mouse",
+    "LABEL_3": "type_text",
+}
+
+# -------------------------------
+# Audio Recording & Transcription
+# -------------------------------
+def record_audio(seconds=5, fs=16000):
     print("🎤 Recording... Speak now!")
-    recording = sd.rec(int(duration * samplerate), samplerate=samplerate,
-                       channels=channels, dtype="int16")
+    audio = sd.rec(int(seconds * fs), samplerate=fs, channels=1, dtype="float32")
     sd.wait()
+    return np.squeeze(audio)
 
-    tmp_wav = tempfile.mktemp(suffix=".wav")
-    wavio.write(tmp_wav, recording, samplerate, sampwidth=2)
-
+def transcribe(audio, lang):
     print("📝 Transcribing...")
-    result = whisper_model.transcribe(tmp_wav, language=lang, fp16=False)
-    os.remove(tmp_wav)
-
+    result = whisper_model.transcribe(audio, language="ta" if lang == "ta" else "en")
     return result["text"].strip()
 
-# -------------------------
-# Execute macOS actions
-# -------------------------
-def execute_action(intent, spoken_text=""):
-    if intent == "open_app":
-        os.system("open -a TextEdit")
-        print("📝 Opened TextEdit")
-
-    elif intent == "type_text":
-        time.sleep(1)
-        pyperclip.copy(spoken_text)
-        pyautogui.hotkey("command", "v")
-        print(f"⌨ Typed: {spoken_text}")
-
-    elif intent == "open_chrome_search":
-        query = spoken_text.replace("search", "").strip()
-        webbrowser.open(f"https://www.google.com/search?q={query}")
-        print(f"🌐 Searching Google for: {query}")
-
-    elif intent == "move":
-        pyautogui.moveRel(100, 0, duration=0.2)
-
-    elif intent == "click_left":
-        pyautogui.click()
-
-    elif intent == "scroll_down":
-        pyautogui.scroll(-500)
-
-    elif intent == "scroll_up":
-        pyautogui.scroll(+500)
-
-    else:
-        print(f"(No handler mapped for intent: {intent})")
-
-# -------------------------
-# Main loop
-# -------------------------
-print("\n🎙️ Voice Command Intent Simulator (macOS)")
+# -------------------------------
+# Main Loop
+# -------------------------------
+print("🎙️ Voice Command Intent Simulator (macOS)")
 print("Options: (1) English | (2) Tamil | (q) Quit\n")
 
 while True:
-    choice = input("👉 Choose language (1=en, 2=ta, q=quit): ").strip().lower()
-    if choice in ["q", "quit", "exit"]:
-        print("👋 Exiting assistant...")
+    lang = input("👉 Choose language (1=en, 2=ta, q=quit): ").strip().lower()
+    if lang == "q":
         break
-
-    lang = "en" if choice == "1" else "ta"
-    spoken_text = record_and_transcribe(lang=lang)
-
-    print(f"🗣️ You said ({lang}): {spoken_text}")
-    if not spoken_text:
-        print("⚠️ No speech detected, try again...\n")
+    if lang not in ["1", "2"]:
         continue
 
-    intent, conf = predict_intent(spoken_text)
-    print(f" → Predicted Intent: {intent} | Confidence: {conf:.4f}")
+    lang = "en" if lang == "1" else "ta"
 
-    if conf > 0.6:
-        execute_action(intent, spoken_text)
+    # Record & transcribe
+    audio = record_audio()
+    text = transcribe(audio, lang)
+    print(f"🗣️ You said ({lang}): {text}")
+
+    # Intent classification
+    classifier = en_classifier if lang == "en" else ta_classifier
+    result = classifier(text, truncation=True)[0]
+    raw_label = result["label"]
+    confidence = result["score"]
+
+    # Map raw label → intent
+    intent = label_to_intent.get(raw_label, raw_label)
+    print(f" → Predicted Intent: {intent} | Confidence: {confidence:.4f}")
+
+    # Execute if high confidence
+    if intent in intent_handlers and confidence > 0.5:
+        intent_handlers[intent]()
     else:
-        print("⚠️ Low confidence, ignoring command.")
+        print(f"(⚠️ No handler mapped or low confidence for intent: {intent})")
 
     print("-" * 50)
